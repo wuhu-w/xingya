@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 C：星芽符号">
+<title>星芽图标概念 C · 星芽符号（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#1B7A5F"/>
+  <circle cx="512" cy="548" r="436" fill="#25876C" opacity=".8"/>
+  <g fill="#FFE28A" opacity=".55"><path d="M206 220 Q212.0 244.0 236 250 Q212.0 256.0 206 280 Q200.0 256.0 176 250 Q200.0 244.0 206 220 Z" fill="#FFE28A" opacity="0.8"/><path d="M836 238 Q840.8 257.2 860 262 Q840.8 266.8 836 286 Q831.2 266.8 812 262 Q831.2 257.2 836 238 Z" fill="#FFE28A" opacity="0.7"/><path d="M826 770 Q830.0 786.0 846 790 Q830.0 794.0 826 810 Q822.0 794.0 806 790 Q822.0 786.0 826 770 Z" fill="#FFE28A" opacity="0.6"/></g>
+</g>
+<g id="symbol">
+  <g transform="translate(496 372) rotate(-40) scale(3.5)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#A9E0BE"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.4" stroke-linecap="round"/></g>
+  <g transform="translate(528 372) rotate(40) scale(3.5)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#A9E0BE"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.4" stroke-linecap="round"/></g>
+  <polygon points="512.0,290.0 604.3,465.0 799.2,498.7 661.4,640.5 689.5,836.3 512.0,749.0 334.5,836.3 362.6,640.5 224.8,498.7 419.7,465.0" fill="#FFC83D" stroke="#E79A00" stroke-width="28" stroke-linejoin="round"/>
+  <polygon points="512.0,442.0 557.8,528.9 654.7,545.6 586.2,616.1 600.2,713.4 512.0,670.0 423.8,713.4 437.8,616.1 369.3,545.6 466.2,528.9" fill="#FFD65C" opacity=".5"/>
+  <circle cx="448" cy="524" r="26" fill="#FFE9A8" opacity=".95"/>
+</g>
+</svg>

@@ -1,0 +1,20 @@
+/* ============ 1. 设计令牌 ============ */
+:root{
+  --bg:#FFF8EC; --bg-rail:#FFF1D8; --surface:#FFFFFF; --surface-soft:#FFFCF6;
+  --ink:#2D2A4A; --ink-2:#55516E; --ink-3:#6F6A87; --line:#EFE3D2;
+  --star:#FFC83D; --star-deep:#E79A00; --star-soft:#FFF3CC; --star-ink:#7A5200;
+  --growth:#2F9E7D; --growth-strong:#1B7A5F; --growth-soft:#E1F5EC; --growth-ink:#15604B; --growth-deep:#145E49;
+  --coral:#FF8A73; --coral-soft:#FFE9E2; --coral-ink:#B3452F;
+  --sky:#5EA8F2; --sky-soft:#E6F2FF;
+  --violet:#7466E8; --violet-soft:#ECE9FF; --violet-strong:#5B4ED6;
+  --danger:#D64B47; --danger-soft:#FDE8E6;
+  --tile-neutral:#F3EEE4; --focus:#2D2A4A;
+  --r-card:28px; --r-inner:20px; --r-btn:20px; --r-input:16px; --r-tile:16px; --r-pill:999px; --r-modal:32px;
+  --shadow-card:0 10px 28px rgba(93,64,28,.08), 0 2px 0 rgba(93,64,28,.04);
+  --shadow-float:0 18px 48px rgba(93,64,28,.16);
+  --font-title:"Yuanti SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --font-body:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,sans-serif;
+  --font-num:ui-rounded,"SF Pro Rounded","Arial Rounded MT Bold","PingFang SC","Microsoft YaHei",sans-serif;
+  --ease:cubic-bezier(.2,.8,.2,1);
+  --review-h:0px;
+}

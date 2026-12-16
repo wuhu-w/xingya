@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星芽 · 应用图标概念稿 A / B / C（阶段二）</title>
+<style>
+*{box-sizing:border-box;}
+body{margin:0;background:#FFF8EC;color:#2D2A4A;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.6;font-weight:500;-webkit-font-smoothing:antialiased;}
+.wrap{max-width:1280px;margin:0 auto;padding:24px 24px 44px;}
+header.top{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px;}
+h1{font-family:"Yuanti SC","PingFang SC","Microsoft YaHei",sans-serif;font-size:28px;font-weight:700;margin:0;line-height:1.25;}
+header.top p{margin:4px 0 0;color:#6F6A87;font-size:14px;font-weight:600;}
+.pill{display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:999px;background:#ECE9FF;color:#5B4ED6;font-weight:700;font-size:14px;}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start;}
+.concept{background:#fff;border:1.5px solid #EFE3D2;border-radius:26px;box-shadow:0 10px 28px rgba(93,64,28,.08);padding:16px 16px 14px;}
+.chead{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+.code{width:40px;height:40px;border-radius:13px;background:#2D2A4A;color:#FFC83D;font-family:"Arial Rounded MT Bold",sans-serif;font-size:22px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none;}
+.chead h2{font-family:"Yuanti SC","PingFang SC","Microsoft YaHei",sans-serif;font-size:21px;margin:0;line-height:1.25;}
+.chead .tag{margin:0;font-size:12.5px;color:#6F6A87;font-weight:600;}
+.showrow{display:flex;justify-content:center;}
+.r200{width:200px;height:200px;border-radius:45px;box-shadow:0 8px 22px rgba(93,64,28,.16);}
+.sizes{display:flex;justify-content:center;align-items:flex-end;gap:12px 16px;flex-wrap:wrap;margin-top:12px;}
+.sz{display:flex;flex-direction:column;align-items:center;gap:4px;}
+.cap{display:block;font-size:11.5px;color:#6F6A87;font-weight:600;margin-top:4px;}
+.rounded{overflow:hidden;line-height:0;box-shadow:0 4px 12px rgba(93,64,28,.12);}
+.rounded svg{width:100%;height:100%;display:block;}
+.r120{width:120px;height:120px;border-radius:27px;}
+.r60{width:60px;height:60px;border-radius:13.5px;}
+.r40{width:40px;height:40px;border-radius:9px;}
+.circle{width:60px;height:60px;border-radius:50%;overflow:hidden;line-height:0;box-shadow:0 4px 12px rgba(93,64,28,.12);}
+.circle svg{width:100%;height:100%;display:block;}
+.gray{filter:grayscale(1);}
+.homes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px;}
+.home{border-radius:18px;padding:10px 8px 12px;display:flex;align-items:flex-start;justify-content:center;gap:6px;}
+.home.light{background:linear-gradient(160deg,#F7E9D2,#FCEFE0 55%,#E9F3EC);}
+.home.dark{background:linear-gradient(160deg,#1E2238,#2A2E4D 55%,#1B2438);}
+.appicon{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;font-weight:700;color:#2D2A4A;}
+.home.dark .appicon{color:#fff;}
+.appicon .rounded{width:52px;height:52px;border-radius:12px;}
+.appicon span{line-height:1.2;}
+.ghost{width:38px;height:38px;border-radius:10px;background:rgba(45,42,74,.10);margin-top:3px;flex:none;}
+.home.dark .ghost{background:rgba(255,255,255,.14);}
+.desc{margin:12px 0 4px;font-size:13.5px;color:#55516E;font-weight:600;line-height:1.6;}
+.meta{margin:0;font-size:12.5px;color:#6F6A87;font-weight:600;line-height:1.6;}
+.meta b{color:#2D2A4A;}
+footer.foot{margin-top:18px;background:#fff;border:1.5px solid #EFE3D2;border-radius:20px;padding:14px 18px;font-size:13.5px;color:#55516E;font-weight:600;line-height:1.7;}
+footer.foot b{color:#2D2A4A;}
+@media (max-width: 1040px){ .grid{grid-template-columns:1fr;} }
+@media (max-width: 560px){ .showrow{flex-direction:column;} .big{width:100%;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>星芽 · 应用图标概念稿 A / B / C</h1>
+      <p>阶段二第一步：请从三套彩色概念中选定 1 套 → 精修（最多 2 轮）→ 导出全套 PNG 与 icon-preview.html</p>
+    </div>
+    <span class="pill">1024×1024 母版 · 不烘焙圆角 · 无文字</span>
+  </header>
+  <div class="grid">
+  <section class="concept" data-code="A">
+    <div class="chead"><span class="code">A</span><div><h2>芽芽头像</h2><p class="tag">默认宠物即品牌主角</p></div></div>
+    <div class="showrow">
+      <div class="sz"><div class="rounded r200"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 A：芽芽头像">
+<title>星芽图标概念 A · 芽芽头像（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#1E896B"/>
+  <circle cx="512" cy="548" r="432" fill="#259476" opacity=".7"/>
+  <path d="M0 792 C220 726 430 760 630 782 C812 802 930 760 1024 738 L1024 1024 L0 1024 Z" fill="#1B7A5F" opacity=".62"/>
+</g>
+<g id="deco" fill="#FFC83D" opacity=".55">
+  <path d="M178 180 Q184.8 207.2 212 214 Q184.8 220.8 178 248 Q171.2 220.8 144 214 Q171.2 207.2 178 180 Z" fill="#FFE28A" opacity="0.8"/><path d="M860 216 Q865.6 238.4 888 244 Q865.6 249.6 860 272 Q854.4 249.6 832 244 Q854.4 238.4 860 216 Z" fill="#FFE28A" opacity="0.7"/><path d="M884 720 Q888.4 737.6 906 742 Q888.4 746.4 884 764 Q879.6 746.4 862 742 Q879.6 737.6 884 720 Z" fill="#FFE28A" opacity="0.65"/><path d="M140 680 Q144.0 696.0 160 700 Q144.0 704.0 140 720 Q136.0 704.0 120 700 Q136.0 696.0 140 680 Z" fill="#FFE28A" opacity="0.6"/>
+</g>
+<g id="yaya">
+  <g id="leaf-ears">
+    <g transform="translate(286 668) rotate(-66) scale(2.35)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="5.4" stroke-linecap="round"/></g>
+    <g transform="translate(738 668) rotate(66) scale(2.35)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="5.4" stroke-linecap="round"/></g>
+  </g>
+  <g id="body">
+    <ellipse cx="512" cy="604" rx="288" ry="262" fill="#FFF3D6"/>
+    <ellipse cx="512" cy="768" rx="212" ry="78" fill="#F3DFB8" opacity=".8"/>
+    <ellipse cx="512" cy="436" rx="156" ry="66" fill="#FFFFFF" opacity=".38"/>
+  </g>
+  <g id="blush">
+    <ellipse cx="292" cy="694" rx="62" ry="36" fill="#FF8A73" opacity=".62"/>
+    <ellipse cx="732" cy="694" rx="62" ry="36" fill="#FF8A73" opacity=".62"/>
+  </g>
+  <g id="eyes">
+    <circle cx="408" cy="612" r="42" fill="#2D2A4A"/><circle cx="394" cy="597" r="15" fill="#FFFFFF"/>
+    <circle cx="616" cy="612" r="42" fill="#2D2A4A"/><circle cx="602" cy="597" r="15" fill="#FFFFFF"/>
+  </g>
+  <g id="mouth">
+    <path d="M454 700 Q512 758 570 700" fill="none" stroke="#2D2A4A" stroke-width="26" stroke-linecap="round"/>
+  </g>
+  <g id="sprout">
+    <g transform="translate(482 398) rotate(-42) scale(3.05)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.2" stroke-linecap="round"/></g>
+    <g transform="translate(542 398) rotate(42) scale(3.05)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.2" stroke-linecap="round"/></g>
+    <polygon points="512.0,160.0 549.0,235.0 631.8,247.1 571.9,305.5 586.1,387.9 512.0,349.0 437.9,387.9 452.1,305.5 392.2,247.1 475.0,235.0" fill="#FFC83D" stroke="#E79A00" stroke-width="26" stroke-linejoin="round"/>
+    <circle cx="470" cy="252" r="20" fill="#FFE9A8" opacity=".95"/>
+  </g>
+</g>
+</svg>
+</div><span class="cap">圆角遮罩模拟 · 1024 母版缩略</span></div>
+    </div>
+    <div class="sizes">
+      <div class="sz"><div class="rounded r120"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 A：芽芽头像">
+<title>星芽图标概念 A · 芽芽头像（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#1E896B"/>
+  <circle cx="512" cy="548" r="432" fill="#259476" opacity=".7"/>
+  <path d="M0 792 C220 726 430 760 630 782 C812 802 930 760 1024 738 L1024 1024 L0 1024 Z" fill="#1B7A5F" opacity=".62"/>
+</g>
+<g id="deco" fill="#FFC83D" opacity=".55">
+  <path d="M178 180 Q184.8 207.2 212 214 Q184.8 220.8 178 248 Q171.2 220.8 144 214 Q171.2 207.2 178 180 Z" fill="#FFE28A" opacity="0.8"/><path d="M860 216 Q865.6 238.4 888 244 Q865.6 249.6 860 272 Q854.4 249.6 832 244 Q854.4 238.4 860 216 Z" fill="#FFE28A" opacity="0.7"/><path d="M884 720 Q888.4 737.6 906 742 Q888.4 746.4 884 764 Q879.6 746.4 862 742 Q879.6 737.6 884 720 Z" fill="#FFE28A" opacity="0.65"/><path d="M140 680 Q144.0 696.0 160 700 Q144.0 704.0 140 720 Q136.0 704.0 120 700 Q136.0 696.0 140 680 Z" fill="#FFE28A" opacity="0.6"/>
+</g>
+<g id="yaya">
+  <g id="leaf-ears">
+    <g transform="translate(286 668) rotate(-66) scale(2.35)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="5.4" stroke-linecap="round"/></g>
+    <g transform="translate(738 668) rotate(66) scale(2.35)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="5.4" stroke-linecap="round"/></g>
+  </g>
+  <g id="body">
+    <ellipse cx="512" cy="604" rx="288" ry="262" fill="#FFF3D6"/>
+    <ellipse cx="512" cy="768" rx="212" ry="78" fill="#F3DFB8" opacity=".8"/>
+    <ellipse cx="512" cy="436" rx="156" ry="66" fill="#FFFFFF" opacity=".38"/>
+  </g>
+  <g id="blush">
+    <ellipse cx="292" cy="694" rx="62" ry="36" fill="#FF8A73" opacity=".62"/>
+    <ellipse cx="732" cy="694" rx="62" ry="36" fill="#FF8A73" opacity=".62"/>
+  </g>
+  <g id="eyes">
+    <circle cx="408" cy="612" r="42" fill="#2D2A4A"/><circle cx="394" cy="597" r="15" fill="#FFFFFF"/>
+    <circle cx="616" cy="612" r="42" fill="#2D2A4A"/><circle cx="602" cy="597" r="15" fill="#FFFFFF"/>
+  </g>
+  <g id="mouth">
+    <path d="M454 700 Q512 758 570 700" fill="none" stroke="#2D2A4A" stroke-width="26" stroke-linecap="round"/>
+  </g>
+  <g id="sprout">
+    <g transform="translate(482 398) rotate(-42) scale(3.05)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.2" stroke-linecap="round"/></g>
+    <g transform="translate(542 398) rotate(42) scale(3.05)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.2" stroke-linecap="round"/></g>
+    <polygon points="512.0,160.0 549.0,235.0 631.8,247.1 571.9,305.5 586.1,387.9 512.0,349.0 437.9,387.9 452.1,305.5 392.2,247.1 475.0,235.0" fill="#FFC83D" stroke="#E79A00" stroke-width="26" stroke-linejoin="round"/>
+    <circle cx="470" cy="252" r="20" fill="#FFE9A8" opacity=".95"/>
+  </g>
+</g>
+</svg>
+</div><span class="cap">120</span></div>
+      <div class="sz"><div class="rounded r60"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 A：芽芽头像">
+<title>星芽图标概念 A · 芽芽头像（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#1E896B"/>
+  <circle cx="512" cy="548" r="432" fill="#259476" opacity=".7"/>
+  <path d="M0 792 C220 726 430 760 630 782 C812 802 930 760 1024 738 L1024 1024 L0 1024 Z" fill="#1B7A5F" opacity=".62"/>
+</g>
+<g id="deco" fill="#FFC83D" opacity=".55">
+  <path d="M178 180 Q184.8 207.2 212 214 Q184.8 220.8 178 248 Q171.2 220.8 144 214 Q171.2 207.2 178 180 Z" fill="#FFE28A" opacity="0.8"/><path d="M860 216 Q865.6 238.4 888 244 Q865.6 249.6 860 272 Q854.4 249.6 832 244 Q854.4 238.4 860 216 Z" fill="#FFE28A" opacity="0.7"/><path d="M884 720 Q888.4 737.6 906 742 Q888.4 746.4 884 764 Q879.6 746.4 862 742 Q879.6 737.6 884 720 Z" fill="#FFE28A" opacity="0.65"/><path d="M140 680 Q144.0 696.0 160 700 Q144.0 704.0 140 720 Q136.0 704.0 120 700 Q136.0 696.0 140 680 Z" fill="#FFE28A" opacity="0.6"/>
+</g>
+<g id="yaya">
+  <g id="leaf-ears">
+    <g transform="translate(286 668) rotate(-66) scale(2.35)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="5.4" stroke-linecap="round"/></g>
+    <g transform="translate(738 668) rotate(66) scale(2.35)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="5.4" stroke-linecap="round"/></g>
+  </g>
+  <g id="body">
+    <ellipse cx="512" cy="604" rx="288" ry="262" fill="#FFF3D6"/>
+    <ellipse cx="512" cy="768" rx="212" ry="78" fill="#F3DFB8" opacity=".8"/>
+    <ellipse cx="512" cy="436" rx="156" ry="66" fill="#FFFFFF" opacity=".38"/>
+  </g>
+  <g id="blush">
+    <ellipse cx="292" cy="694" rx="62" ry="36" fill="#FF8A73" opacity=".62"/>
+    <ellipse cx="732" cy="694" rx="62" ry="36" fill="#FF8A73" opacity=".62"/>
+  </g>
+  <g id="eyes">
+    <circle cx="408" cy="612" r="42" fill="#2D2A4A"/><circle cx="394" cy="597" r="15" fill="#FFFFFF"/>
+    <circle cx="616" cy="612" r="42" fill="#2D2A4A"/><circle cx="602" cy="597" r="15" fill="#FFFFFF"/>
+  </g>
+  <g id="mouth">
+    <path d="M454 700 Q512 758 570 700" fill="none" stroke="#2D2A4A" stroke-width="26" stroke-linecap="round"/>
+  </g>
+  <g id="sprout">
+    <g transform="translate(482 398) rotate(-42) scale(3.05)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.2" stroke-linecap="round"/></g>
+    <g transform="translate(542 398) rotate(42) scale(3.05)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.2" stroke-linecap="round"/></g>
+    <polygon points="512.0,160.0 549.0,235.0 631.8,247.1 571.9,305.5 586.1,387.9 512.0,349.0 437.9,387.9 452.1,305.5 392.2,247.1 475.0,235.0" fill="#FFC83D" stroke="#E79A00" stroke-width="26" stroke-linejoin="round"/>
+    <circle cx="470" cy="252" r="20" fill="#FFE9A8" opacity=".95"/>
+  </g>
+</g>
+</svg>
+</div><span class="cap">60</span></div>
+      <div class="sz"><div class="rounded r40"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 A：芽芽头像">
+<title>星芽图标概念 A · 芽芽头像（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#1E896B"/>
+  <circle cx="512" cy="548" r="432" fill="#259476" opacity=".7"/>
+  <path d="M0 792 C220 726 430 760 630 782 C812 802 930 760 1024 738 L1024 1024 L0 1024 Z" fill="#1B7A5F" opacity=".62"/>
+</g>
+<g id="deco" fill="#FFC83D" opacity=".55">
+  <path d="M178 180 Q184.8 207.2 212 214 Q184.8 220.8 178 248 Q171.2 220.8 144 214 Q171.2 207.2 178 180 Z" fill="#FFE28A" opacity="0.8"/><path d="M860 216 Q865.6 238.4 888 244 Q865.6 249.6 860 272 Q854.4 249.6 832 244 Q854.4 238.4 860 216 Z" fill="#FFE28A" opacity="0.7"/><path d="M884 720 Q888.4 737.6 906 742 Q888.4 746.4 884 764 Q879.6 746.4 862 742 Q879.6 737.6 884 720 Z" fill="#FFE28A" opacity="0.65"/><path d="M140 680 Q144.0 696.0 160 700 Q144.0 704.0 140 720 Q136.0 704.0 120 700 Q136.0 696.0 140 680 Z" fill="#FFE28A" opacity="0.6"/>
+</g>
+<g id="yaya">
+  <g id="leaf-ears">
+    <g transform="translate(286 668) rotate(-66) scale(2.35)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="5.4" stroke-linecap="round"/></g>
+    <g transform="translate(738 668) rotate(66) scale(2.35)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="5.4" stroke-linecap="round"/></g>
+  </g>
+  <g id="body">
+    <ellipse cx="512" cy="604" rx="288" ry="262" fill="#FFF3D6"/>
+    <ellipse cx="512" cy="768" rx="212" ry="78" fill="#F3DFB8" opacity=".8"/>
+    <ellipse cx="512" cy="436" rx="156" ry="66" fill="#FFFFFF" opacity=".38"/>
+  </g>
+  <g id="blush">
+    <ellipse cx="292" cy="694" rx="62" ry="36" fill="#FF8A73" opacity=".62"/>
+    <ellipse cx="732" cy="694" rx="62" ry="36" fill="#FF8A73" opacity=".62"/>
+  </g>
+  <g id="eyes">
+    <circle cx="408" cy="612" r="42" fill="#2D2A4A"/><circle cx="394" cy="597" r="15" fill="#FFFFFF"/>
+    <circle cx="616" cy="612" r="42" fill="#2D2A4A"/><circle cx="602" cy="597" r="15" fill="#FFFFFF"/>
+  </g>
+  <g id="mouth">
+    <path d="M454 700 Q512 758 570 700" fill="none" stroke="#2D2A4A" stroke-width="26" stroke-linecap="round"/>
+  </g>
+  <g id="sprout">
+    <g transform="translate(482 398) rotate(-42) scale(3.05)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.2" stroke-linecap="round"/></g>
+    <g transform="translate(542 398) rotate(42) scale(3.05)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.2" stroke-linecap="round"/></g>
+    <polygon points="512.0,160.0 549.0,235.0 631.8,247.1 571.9,305.5 586.1,387.9 512.0,349.0 437.9,387.9 452.1,305.5 392.2,247.1 475.0,235.0" fill="#FFC83D" stroke="#E79A00" stroke-width="26" stroke-linejoin="round"/>
+    <circle cx="470" cy="252" r="20" fill="#FFE9A8" opacity=".95"/>
+  </g>
+</g>
+</svg>
+</div><span class="cap">40</span></div>
+      <div class="sz"><div class="circle r60"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 A：芽芽头像">
+<title>星芽图标概念 A · 芽芽头像（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#1E896B"/>
+  <circle cx="512" cy="548" r="432" fill="#259476" opacity=".7"/>
+  <path d="M0 792 C220 726 430 760 630 782 C812 802 930 760 1024 738 L1024 1024 L0 1024 Z" fill="#1B7A5F" opacity=".62"/>
+</g>
+<g id="deco" fill="#FFC83D" opacity=".55">
+  <path d="M178 180 Q184.8 207.2 212 214 Q184.8 220.8 178 248 Q171.2 220.8 144 214 Q171.2 207.2 178 180 Z" fill="#FFE28A" opacity="0.8"/><path d="M860 216 Q865.6 238.4 888 244 Q865.6 249.6 860 272 Q854.4 249.6 832 244 Q854.4 238.4 860 216 Z" fill="#FFE28A" opacity="0.7"/><path d="M884 720 Q888.4 737.6 906 742 Q888.4 746.4 884 764 Q879.6 746.4 862 742 Q879.6 737.6 884 720 Z" fill="#FFE28A" opacity="0.65"/><path d="M140 680 Q144.0 696.0 160 700 Q144.0 704.0 140 720 Q136.0 704.0 120 700 Q136.0 696.0 140 680 Z" fill="#FFE28A" opacity="0.6"/>
+</g>
+<g id="yaya">
+  <g id="leaf-ears">
+    <g transform="translate(286 668) rotate(-66) scale(2.35)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="5.4" stroke-linecap="round"/></g>
+    <g transform="translate(738 668) rotate(66) scale(2.35)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="5.4" stroke-linecap="round"/></g>
+  </g>
+  <g id="body">
+    <ellipse cx="512" cy="604" rx="288" ry="262" fill="#FFF3D6"/>
+    <ellipse cx="512" cy="768" rx="212" ry="78" fill="#F3DFB8" opacity=".8"/>
+    <ellipse cx="512" cy="436" rx="156" ry="66" fill="#FFFFFF" opacity=".38"/>
+  </g>
+  <g id="blush">
+    <ellipse cx="292" cy="694" rx="62" ry="36" fill="#FF8A73" opacity=".62"/>
+    <ellipse cx="732" cy="694" rx="62" ry="36" fill="#FF8A73" opacity=".62"/>
+  </g>
+  <g id="eyes">
+    <circle cx="408" cy="612" r="42" fill="#2D2A4A"/><circle cx="394" cy="597" r="15" fill="#FFFFFF"/>
+    <circle cx="616" cy="612" r="42" fill="#2D2A4A"/><circle cx="602" cy="597" r="15" fill="#FFFFFF"/>
+  </g>
+  <g id="mouth">
+    <path d="M454 700 Q512 758 570 700" fill="none" stroke="#2D2A4A" stroke-width="26" stroke-linecap="round"/>
+  </g>
+  <g id="sprout">
+    <g transform="translate(482 398) rotate(-42) scale(3.05)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.2" stroke-linecap="round"/></g>
+    <g transform="translate(542 398) rotate(42) scale(3.05)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.2" stroke-linecap="round"/></g>
+    <polygon points="512.0,160.0 549.0,235.0 631.8,247.1 571.9,305.5 586.1,387.9 512.0,349.0 437.9,387.9 452.1,305.5 392.2,247.1 475.0,235.0" fill="#FFC83D" stroke="#E79A00" stroke-width="26" stroke-linejoin="round"/>
+    <circle cx="470" cy="252" r="20" fill="#FFE9A8" opacity=".95"/>
+  </g>
+</g>
+</svg>
+</div><span class="cap">圆形遮罩</span></div>
+      <div class="sz"><div class="rounded r60 gray"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 A：芽芽头像">
+<title>星芽图标概念 A · 芽芽头像（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#1E896B"/>
+  <circle cx="512" cy="548" r="432" fill="#259476" opacity=".7"/>
+  <path d="M0 792 C220 726 430 760 630 782 C812 802 930 760 1024 738 L1024 1024 L0 1024 Z" fill="#1B7A5F" opacity=".62"/>
+</g>
+<g id="deco" fill="#FFC83D" opacity=".55">
+  <path d="M178 180 Q184.8 207.2 212 214 Q184.8 220.8 178 248 Q171.2 220.8 144 214 Q171.2 207.2 178 180 Z" fill="#FFE28A" opacity="0.8"/><path d="M860 216 Q865.6 238.4 888 244 Q865.6 249.6 860 272 Q854.4 249.6 832 244 Q854.4 238.4 860 216 Z" fill="#FFE28A" opacity="0.7"/><path d="M884 720 Q888.4 737.6 906 742 Q888.4 746.4 884 764 Q879.6 746.4 862 742 Q879.6 737.6 884 720 Z" fill="#FFE28A" opacity="0.65"/><path d="M140 680 Q144.0 696.0 160 700 Q144.0 704.0 140 720 Q136.0 704.0 120 700 Q136.0 696.0 140 680 Z" fill="#FFE28A" opacity="0.6"/>
+</g>
+<g id="yaya">
+  <g id="leaf-ears">
+    <g transform="translate(286 668) rotate(-66) scale(2.35)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="5.4" stroke-linecap="round"/></g>
+    <g transform="translate(738 668) rotate(66) scale(2.35)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="5.4" stroke-linecap="round"/></g>
+  </g>
+  <g id="body">
+    <ellipse cx="512" cy="604" rx="288" ry="262" fill="#FFF3D6"/>
+    <ellipse cx="512" cy="768" rx="212" ry="78" fill="#F3DFB8" opacity=".8"/>
+    <ellipse cx="512" cy="436" rx="156" ry="66" fill="#FFFFFF" opacity=".38"/>
+  </g>
+  <g id="blush">
+    <ellipse cx="292" cy="694" rx="62" ry="36" fill="#FF8A73" opacity=".62"/>
+    <ellipse cx="732" cy="694" rx="62" ry="36" fill="#FF8A73" opacity=".62"/>
+  </g>
+  <g id="eyes">
+    <circle cx="408" cy="612" r="42" fill="#2D2A4A"/><circle cx="394" cy="597" r="15" fill="#FFFFFF"/>
+    <circle cx="616" cy="612" r="42" fill="#2D2A4A"/><circle cx="602" cy="597" r="15" fill="#FFFFFF"/>
+  </g>
+  <g id="mouth">
+    <path d="M454 700 Q512 758 570 700" fill="none" stroke="#2D2A4A" stroke-width="26" stroke-linecap="round"/>
+  </g>
+  <g id="sprout">
+    <g transform="translate(482 398) rotate(-42) scale(3.05)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.2" stroke-linecap="round"/></g>
+    <g transform="translate(542 398) rotate(42) scale(3.05)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.2" stroke-linecap="round"/></g>
+    <polygon points="512.0,160.0 549.0,235.0 631.8,247.1 571.9,305.5 586.1,387.9 512.0,349.0 437.9,387.9 452.1,305.5 392.2,247.1 475.0,235.0" fill="#FFC83D" stroke="#E79A00" stroke-width="26" stroke-linejoin="round"/>
+    <circle cx="470" cy="252" r="20" fill="#FFE9A8" opacity=".95"/>
+  </g>
+</g>
+</svg>
+</div><span class="cap">去色</span></div>
+    </div>
+    <div class="homes">
+      <div class="home light"><div class="appicon"><div class="rounded r60"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 A：芽芽头像">
+<title>星芽图标概念 A · 芽芽头像（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#1E896B"/>
+  <circle cx="512" cy="548" r="432" fill="#259476" opacity=".7"/>
+  <path d="M0 792 C220 726 430 760 630 782 C812 802 930 760 1024 738 L1024 1024 L0 1024 Z" fill="#1B7A5F" opacity=".62"/>
+</g>
+<g id="deco" fill="#FFC83D" opacity=".55">
+  <path d="M178 180 Q184.8 207.2 212 214 Q184.8 220.8 178 248 Q171.2 220.8 144 214 Q171.2 207.2 178 180 Z" fill="#FFE28A" opacity="0.8"/><path d="M860 216 Q865.6 238.4 888 244 Q865.6 249.6 860 272 Q854.4 249.6 832 244 Q854.4 238.4 860 216 Z" fill="#FFE28A" opacity="0.7"/><path d="M884 720 Q888.4 737.6 906 742 Q888.4 746.4 884 764 Q879.6 746.4 862 742 Q879.6 737.6 884 720 Z" fill="#FFE28A" opacity="0.65"/><path d="M140 680 Q144.0 696.0 160 700 Q144.0 704.0 140 720 Q136.0 704.0 120 700 Q136.0 696.0 140 680 Z" fill="#FFE28A" opacity="0.6"/>
+</g>
+<g id="yaya">
+  <g id="leaf-ears">
+    <g transform="translate(286 668) rotate(-66) scale(2.35)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="5.4" stroke-linecap="round"/></g>
+    <g transform="translate(738 668) rotate(66) scale(2.35)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="5.4" stroke-linecap="round"/></g>
+  </g>
+  <g id="body">
+    <ellipse cx="512" cy="604" rx="288" ry="262" fill="#FFF3D6"/>
+    <ellipse cx="512" cy="768" rx="212" ry="78" fill="#F3DFB8" opacity=".8"/>
+    <ellipse cx="512" cy="436" rx="156" ry="66" fill="#FFFFFF" opacity=".38"/>
+  </g>
+  <g id="blush">
+    <ellipse cx="292" cy="694" rx="62" ry="36" fill="#FF8A73" opacity=".62"/>
+    <ellipse cx="732" cy="694" rx="62" ry="36" fill="#FF8A73" opacity=".62"/>
+  </g>
+  <g id="eyes">
+    <circle cx="408" cy="612" r="42" fill="#2D2A4A"/><circle cx="394" cy="597" r="15" fill="#FFFFFF"/>
+    <circle cx="616" cy="612" r="42" fill="#2D2A4A"/><circle cx="602" cy="597" r="15" fill="#FFFFFF"/>
+  </g>
+  <g id="mouth">
+    <path d="M454 700 Q512 758 570 700" fill="none" stroke="#2D2A4A" stroke-width="26" stroke-linecap="round"/>
+  </g>
+  <g id="sprout">
+    <g transform="translate(482 398) rotate(-42) scale(3.05)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.2" stroke-linecap="round"/></g>
+    <g transform="translate(542 398) rotate(42) scale(3.05)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.2" stroke-linecap="round"/></g>
+    <polygon points="512.0,160.0 549.0,235.0 631.8,247.1 571.9,305.5 586.1,387.9 512.0,349.0 437.9,387.9 452.1,305.5 392.2,247.1 475.0,235.0" fill="#FFC83D" stroke="#E79A00" stroke-width="26" stroke-linejoin="round"/>
+    <circle cx="470" cy="252" r="20" fill="#FFE9A8" opacity=".95"/>
+  </g>
+</g>
+</svg>
+</div><span>星芽</span></div><div class="ghost"></div><div class="ghost"></div></div>
+      <div class="home dark"><div class="appicon"><div class="rounded r60"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 A：芽芽头像">
+<title>星芽图标概念 A · 芽芽头像（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#1E896B"/>
+  <circle cx="512" cy="548" r="432" fill="#259476" opacity=".7"/>
+  <path d="M0 792 C220 726 430 760 630 782 C812 802 930 760 1024 738 L1024 1024 L0 1024 Z" fill="#1B7A5F" opacity=".62"/>
+</g>
+<g id="deco" fill="#FFC83D" opacity=".55">
+  <path d="M178 180 Q184.8 207.2 212 214 Q184.8 220.8 178 248 Q171.2 220.8 144 214 Q171.2 207.2 178 180 Z" fill="#FFE28A" opacity="0.8"/><path d="M860 216 Q865.6 238.4 888 244 Q865.6 249.6 860 272 Q854.4 249.6 832 244 Q854.4 238.4 860 216 Z" fill="#FFE28A" opacity="0.7"/><path d="M884 720 Q888.4 737.6 906 742 Q888.4 746.4 884 764 Q879.6 746.4 862 742 Q879.6 737.6 884 720 Z" fill="#FFE28A" opacity="0.65"/><path d="M140 680 Q144.0 696.0 160 700 Q144.0 704.0 140 720 Q136.0 704.0 120 700 Q136.0 696.0 140 680 Z" fill="#FFE28A" opacity="0.6"/>
+</g>
+<g id="yaya">
+  <g id="leaf-ears">
+    <g transform="translate(286 668) rotate(-66) scale(2.35)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="5.4" stroke-linecap="round"/></g>
+    <g transform="translate(738 668) rotate(66) scale(2.35)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="5.4" stroke-linecap="round"/></g>
+  </g>
+  <g id="body">
+    <ellipse cx="512" cy="604" rx="288" ry="262" fill="#FFF3D6"/>
+    <ellipse cx="512" cy="768" rx="212" ry="78" fill="#F3DFB8" opacity=".8"/>
+    <ellipse cx="512" cy="436" rx="156" ry="66" fill="#FFFFFF" opacity=".38"/>
+  </g>
+  <g id="blush">
+    <ellipse cx="292" cy="694" rx="62" ry="36" fill="#FF8A73" opacity=".62"/>
+    <ellipse cx="732" cy="694" rx="62" ry="36" fill="#FF8A73" opacity=".62"/>
+  </g>
+  <g id="eyes">
+    <circle cx="408" cy="612" r="42" fill="#2D2A4A"/><circle cx="394" cy="597" r="15" fill="#FFFFFF"/>
+    <circle cx="616" cy="612" r="42" fill="#2D2A4A"/><circle cx="602" cy="597" r="15" fill="#FFFFFF"/>
+  </g>
+  <g id="mouth">
+    <path d="M454 700 Q512 758 570 700" fill="none" stroke="#2D2A4A" stroke-width="26" stroke-linecap="round"/>
+  </g>
+  <g id="sprout">
+    <g transform="translate(482 398) rotate(-42) scale(3.05)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.2" stroke-linecap="round"/></g>
+    <g transform="translate(542 398) rotate(42) scale(3.05)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.2" stroke-linecap="round"/></g>
+    <polygon points="512.0,160.0 549.0,235.0 631.8,247.1 571.9,305.5 586.1,387.9 512.0,349.0 437.9,387.9 452.1,305.5 392.2,247.1 475.0,235.0" fill="#FFC83D" stroke="#E79A00" stroke-width="26" stroke-linejoin="round"/>
+    <circle cx="470" cy="252" r="20" fill="#FFE9A8" opacity=".95"/>
+  </g>
+</g>
+</svg>
+</div><span>星芽</span></div><div class="ghost"></div><div class="ghost"></div></div>
+    </div>
+    <p class="desc">满版叶绿底 + 奶油色芽芽脸：墨色豆豆眼、珊瑚腮红、微笑，头顶圆润金色星芽与两片嫩叶。关键元素收在中心约 78% 圆内。</p>
+    <p class="meta"><b>优点</b> 亲和、独特，40px 仍易辨认；与星芽乐园直接呼应；其余 3 只伙伴不进入图标。　<b>注意</b> 需控制细节，避免像常见卡通动物；精修时做并排相似性检查。</p>
+  </section>
+  <section class="concept" data-code="B">
+    <div class="chead"><span class="code">B</span><div><h2>星星罐与嫩芽</h2><p class="tag">把“攒星星、长成长”画成图标</p></div></div>
+    <div class="showrow">
+      <div class="sz"><div class="rounded r200"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 B：星星罐与嫩芽">
+<title>星芽图标概念 B · 星星罐与嫩芽（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#FFF3D6"/>
+  <circle cx="512" cy="560" r="430" fill="#FFF9E8"/>
+  <g fill="#FFD65C" opacity=".7"><path d="M176 202 Q182.0 226.0 206 232 Q182.0 238.0 176 262 Q170.0 238.0 146 232 Q170.0 226.0 176 202 Z" fill="#FFC83D" opacity="0.75"/><path d="M856 194 Q861.2 214.8 882 220 Q861.2 225.2 856 246 Q850.8 225.2 830 220 Q850.8 214.8 856 194 Z" fill="#FFC83D" opacity="0.7"/><path d="M884 772 Q888.0 788.0 904 792 Q888.0 796.0 884 812 Q880.0 796.0 864 792 Q880.0 788.0 884 772 Z" fill="#FFC83D" opacity="0.6"/><path d="M146 764 Q149.6 778.4 164 782 Q149.6 785.6 146 800 Q142.4 785.6 128 782 Q142.4 778.4 146 764 Z" fill="#FFC83D" opacity="0.6"/></g>
+</g>
+<g id="sprout">
+  <g transform="translate(498 326) rotate(-42) scale(3.15)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.0" stroke-linecap="round"/></g>
+  <g transform="translate(526 326) rotate(42) scale(3.15)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.0" stroke-linecap="round"/></g>
+</g>
+<g id="jar">
+  <rect x="288" y="404" width="448" height="468" rx="112" fill="#EAF6FB" stroke="#A9D9E8" stroke-width="18"/>
+  <path d="M300 790 Q512 852 724 790 L724 772 Q724 814 672 826 Q512 872 352 826 Q300 814 300 772 Z" fill="#D6ECF5" opacity=".85"/>
+  <path d="M352 520 Q326 630 348 730" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" opacity=".95"/>
+  <polygon points="512.0,526.0 547.9,598.6 628.0,610.3 570.0,666.9 583.7,746.7 512.0,709.0 440.3,746.7 454.0,666.9 396.0,610.3 476.1,598.6" fill="#FFC83D" stroke="#E79A00" stroke-width="24" stroke-linejoin="round"/>
+  <circle cx="474" cy="610" r="18" fill="#FFE9A8" opacity=".95"/>
+  <path d="M372 544 Q376.4 561.6 394 566 Q376.4 570.4 372 588 Q367.6 570.4 350 566 Q367.6 561.6 372 544 Z" fill="#FFD65C" opacity="0.95"/><path d="M654 724 Q657.6 738.4 672 742 Q657.6 745.6 654 760 Q650.4 745.6 636 742 Q650.4 738.4 654 724 Z" fill="#FFD65C" opacity="0.9"/><path d="M636 534 Q638.8 545.2 650 548 Q638.8 550.8 636 562 Q633.2 550.8 622 548 Q633.2 545.2 636 534 Z" fill="#FFE28A" opacity="0.95"/>
+</g>
+<g id="lid">
+  <rect x="308" y="298" width="408" height="116" rx="58" fill="#FF8A73"/>
+  <rect x="308" y="366" width="408" height="48" rx="24" fill="#E8735C" opacity=".55"/>
+  <rect x="356" y="322" width="120" height="22" rx="11" fill="#FFD0C4" opacity=".85"/>
+</g>
+</svg>
+</div><span class="cap">圆角遮罩模拟 · 1024 母版缩略</span></div>
+    </div>
+    <div class="sizes">
+      <div class="sz"><div class="rounded r120"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 B：星星罐与嫩芽">
+<title>星芽图标概念 B · 星星罐与嫩芽（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#FFF3D6"/>
+  <circle cx="512" cy="560" r="430" fill="#FFF9E8"/>
+  <g fill="#FFD65C" opacity=".7"><path d="M176 202 Q182.0 226.0 206 232 Q182.0 238.0 176 262 Q170.0 238.0 146 232 Q170.0 226.0 176 202 Z" fill="#FFC83D" opacity="0.75"/><path d="M856 194 Q861.2 214.8 882 220 Q861.2 225.2 856 246 Q850.8 225.2 830 220 Q850.8 214.8 856 194 Z" fill="#FFC83D" opacity="0.7"/><path d="M884 772 Q888.0 788.0 904 792 Q888.0 796.0 884 812 Q880.0 796.0 864 792 Q880.0 788.0 884 772 Z" fill="#FFC83D" opacity="0.6"/><path d="M146 764 Q149.6 778.4 164 782 Q149.6 785.6 146 800 Q142.4 785.6 128 782 Q142.4 778.4 146 764 Z" fill="#FFC83D" opacity="0.6"/></g>
+</g>
+<g id="sprout">
+  <g transform="translate(498 326) rotate(-42) scale(3.15)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.0" stroke-linecap="round"/></g>
+  <g transform="translate(526 326) rotate(42) scale(3.15)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.0" stroke-linecap="round"/></g>
+</g>
+<g id="jar">
+  <rect x="288" y="404" width="448" height="468" rx="112" fill="#EAF6FB" stroke="#A9D9E8" stroke-width="18"/>
+  <path d="M300 790 Q512 852 724 790 L724 772 Q724 814 672 826 Q512 872 352 826 Q300 814 300 772 Z" fill="#D6ECF5" opacity=".85"/>
+  <path d="M352 520 Q326 630 348 730" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" opacity=".95"/>
+  <polygon points="512.0,526.0 547.9,598.6 628.0,610.3 570.0,666.9 583.7,746.7 512.0,709.0 440.3,746.7 454.0,666.9 396.0,610.3 476.1,598.6" fill="#FFC83D" stroke="#E79A00" stroke-width="24" stroke-linejoin="round"/>
+  <circle cx="474" cy="610" r="18" fill="#FFE9A8" opacity=".95"/>
+  <path d="M372 544 Q376.4 561.6 394 566 Q376.4 570.4 372 588 Q367.6 570.4 350 566 Q367.6 561.6 372 544 Z" fill="#FFD65C" opacity="0.95"/><path d="M654 724 Q657.6 738.4 672 742 Q657.6 745.6 654 760 Q650.4 745.6 636 742 Q650.4 738.4 654 724 Z" fill="#FFD65C" opacity="0.9"/><path d="M636 534 Q638.8 545.2 650 548 Q638.8 550.8 636 562 Q633.2 550.8 622 548 Q633.2 545.2 636 534 Z" fill="#FFE28A" opacity="0.95"/>
+</g>
+<g id="lid">
+  <rect x="308" y="298" width="408" height="116" rx="58" fill="#FF8A73"/>
+  <rect x="308" y="366" width="408" height="48" rx="24" fill="#E8735C" opacity=".55"/>
+  <rect x="356" y="322" width="120" height="22" rx="11" fill="#FFD0C4" opacity=".85"/>
+</g>
+</svg>
+</div><span class="cap">120</span></div>
+      <div class="sz"><div class="rounded r60"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 B：星星罐与嫩芽">
+<title>星芽图标概念 B · 星星罐与嫩芽（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#FFF3D6"/>
+  <circle cx="512" cy="560" r="430" fill="#FFF9E8"/>
+  <g fill="#FFD65C" opacity=".7"><path d="M176 202 Q182.0 226.0 206 232 Q182.0 238.0 176 262 Q170.0 238.0 146 232 Q170.0 226.0 176 202 Z" fill="#FFC83D" opacity="0.75"/><path d="M856 194 Q861.2 214.8 882 220 Q861.2 225.2 856 246 Q850.8 225.2 830 220 Q850.8 214.8 856 194 Z" fill="#FFC83D" opacity="0.7"/><path d="M884 772 Q888.0 788.0 904 792 Q888.0 796.0 884 812 Q880.0 796.0 864 792 Q880.0 788.0 884 772 Z" fill="#FFC83D" opacity="0.6"/><path d="M146 764 Q149.6 778.4 164 782 Q149.6 785.6 146 800 Q142.4 785.6 128 782 Q142.4 778.4 146 764 Z" fill="#FFC83D" opacity="0.6"/></g>
+</g>
+<g id="sprout">
+  <g transform="translate(498 326) rotate(-42) scale(3.15)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.0" stroke-linecap="round"/></g>
+  <g transform="translate(526 326) rotate(42) scale(3.15)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.0" stroke-linecap="round"/></g>
+</g>
+<g id="jar">
+  <rect x="288" y="404" width="448" height="468" rx="112" fill="#EAF6FB" stroke="#A9D9E8" stroke-width="18"/>
+  <path d="M300 790 Q512 852 724 790 L724 772 Q724 814 672 826 Q512 872 352 826 Q300 814 300 772 Z" fill="#D6ECF5" opacity=".85"/>
+  <path d="M352 520 Q326 630 348 730" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" opacity=".95"/>
+  <polygon points="512.0,526.0 547.9,598.6 628.0,610.3 570.0,666.9 583.7,746.7 512.0,709.0 440.3,746.7 454.0,666.9 396.0,610.3 476.1,598.6" fill="#FFC83D" stroke="#E79A00" stroke-width="24" stroke-linejoin="round"/>
+  <circle cx="474" cy="610" r="18" fill="#FFE9A8" opacity=".95"/>
+  <path d="M372 544 Q376.4 561.6 394 566 Q376.4 570.4 372 588 Q367.6 570.4 350 566 Q367.6 561.6 372 544 Z" fill="#FFD65C" opacity="0.95"/><path d="M654 724 Q657.6 738.4 672 742 Q657.6 745.6 654 760 Q650.4 745.6 636 742 Q650.4 738.4 654 724 Z" fill="#FFD65C" opacity="0.9"/><path d="M636 534 Q638.8 545.2 650 548 Q638.8 550.8 636 562 Q633.2 550.8 622 548 Q633.2 545.2 636 534 Z" fill="#FFE28A" opacity="0.95"/>
+</g>
+<g id="lid">
+  <rect x="308" y="298" width="408" height="116" rx="58" fill="#FF8A73"/>
+  <rect x="308" y="366" width="408" height="48" rx="24" fill="#E8735C" opacity=".55"/>
+  <rect x="356" y="322" width="120" height="22" rx="11" fill="#FFD0C4" opacity=".85"/>
+</g>
+</svg>
+</div><span class="cap">60</span></div>
+      <div class="sz"><div class="rounded r40"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 B：星星罐与嫩芽">
+<title>星芽图标概念 B · 星星罐与嫩芽（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#FFF3D6"/>
+  <circle cx="512" cy="560" r="430" fill="#FFF9E8"/>
+  <g fill="#FFD65C" opacity=".7"><path d="M176 202 Q182.0 226.0 206 232 Q182.0 238.0 176 262 Q170.0 238.0 146 232 Q170.0 226.0 176 202 Z" fill="#FFC83D" opacity="0.75"/><path d="M856 194 Q861.2 214.8 882 220 Q861.2 225.2 856 246 Q850.8 225.2 830 220 Q850.8 214.8 856 194 Z" fill="#FFC83D" opacity="0.7"/><path d="M884 772 Q888.0 788.0 904 792 Q888.0 796.0 884 812 Q880.0 796.0 864 792 Q880.0 788.0 884 772 Z" fill="#FFC83D" opacity="0.6"/><path d="M146 764 Q149.6 778.4 164 782 Q149.6 785.6 146 800 Q142.4 785.6 128 782 Q142.4 778.4 146 764 Z" fill="#FFC83D" opacity="0.6"/></g>
+</g>
+<g id="sprout">
+  <g transform="translate(498 326) rotate(-42) scale(3.15)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.0" stroke-linecap="round"/></g>
+  <g transform="translate(526 326) rotate(42) scale(3.15)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.0" stroke-linecap="round"/></g>
+</g>
+<g id="jar">
+  <rect x="288" y="404" width="448" height="468" rx="112" fill="#EAF6FB" stroke="#A9D9E8" stroke-width="18"/>
+  <path d="M300 790 Q512 852 724 790 L724 772 Q724 814 672 826 Q512 872 352 826 Q300 814 300 772 Z" fill="#D6ECF5" opacity=".85"/>
+  <path d="M352 520 Q326 630 348 730" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" opacity=".95"/>
+  <polygon points="512.0,526.0 547.9,598.6 628.0,610.3 570.0,666.9 583.7,746.7 512.0,709.0 440.3,746.7 454.0,666.9 396.0,610.3 476.1,598.6" fill="#FFC83D" stroke="#E79A00" stroke-width="24" stroke-linejoin="round"/>
+  <circle cx="474" cy="610" r="18" fill="#FFE9A8" opacity=".95"/>
+  <path d="M372 544 Q376.4 561.6 394 566 Q376.4 570.4 372 588 Q367.6 570.4 350 566 Q367.6 561.6 372 544 Z" fill="#FFD65C" opacity="0.95"/><path d="M654 724 Q657.6 738.4 672 742 Q657.6 745.6 654 760 Q650.4 745.6 636 742 Q650.4 738.4 654 724 Z" fill="#FFD65C" opacity="0.9"/><path d="M636 534 Q638.8 545.2 650 548 Q638.8 550.8 636 562 Q633.2 550.8 622 548 Q633.2 545.2 636 534 Z" fill="#FFE28A" opacity="0.95"/>
+</g>
+<g id="lid">
+  <rect x="308" y="298" width="408" height="116" rx="58" fill="#FF8A73"/>
+  <rect x="308" y="366" width="408" height="48" rx="24" fill="#E8735C" opacity=".55"/>
+  <rect x="356" y="322" width="120" height="22" rx="11" fill="#FFD0C4" opacity=".85"/>
+</g>
+</svg>
+</div><span class="cap">40</span></div>
+      <div class="sz"><div class="circle r60"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 B：星星罐与嫩芽">
+<title>星芽图标概念 B · 星星罐与嫩芽（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#FFF3D6"/>
+  <circle cx="512" cy="560" r="430" fill="#FFF9E8"/>
+  <g fill="#FFD65C" opacity=".7"><path d="M176 202 Q182.0 226.0 206 232 Q182.0 238.0 176 262 Q170.0 238.0 146 232 Q170.0 226.0 176 202 Z" fill="#FFC83D" opacity="0.75"/><path d="M856 194 Q861.2 214.8 882 220 Q861.2 225.2 856 246 Q850.8 225.2 830 220 Q850.8 214.8 856 194 Z" fill="#FFC83D" opacity="0.7"/><path d="M884 772 Q888.0 788.0 904 792 Q888.0 796.0 884 812 Q880.0 796.0 864 792 Q880.0 788.0 884 772 Z" fill="#FFC83D" opacity="0.6"/><path d="M146 764 Q149.6 778.4 164 782 Q149.6 785.6 146 800 Q142.4 785.6 128 782 Q142.4 778.4 146 764 Z" fill="#FFC83D" opacity="0.6"/></g>
+</g>
+<g id="sprout">
+  <g transform="translate(498 326) rotate(-42) scale(3.15)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.0" stroke-linecap="round"/></g>
+  <g transform="translate(526 326) rotate(42) scale(3.15)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.0" stroke-linecap="round"/></g>
+</g>
+<g id="jar">
+  <rect x="288" y="404" width="448" height="468" rx="112" fill="#EAF6FB" stroke="#A9D9E8" stroke-width="18"/>
+  <path d="M300 790 Q512 852 724 790 L724 772 Q724 814 672 826 Q512 872 352 826 Q300 814 300 772 Z" fill="#D6ECF5" opacity=".85"/>
+  <path d="M352 520 Q326 630 348 730" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" opacity=".95"/>
+  <polygon points="512.0,526.0 547.9,598.6 628.0,610.3 570.0,666.9 583.7,746.7 512.0,709.0 440.3,746.7 454.0,666.9 396.0,610.3 476.1,598.6" fill="#FFC83D" stroke="#E79A00" stroke-width="24" stroke-linejoin="round"/>
+  <circle cx="474" cy="610" r="18" fill="#FFE9A8" opacity=".95"/>
+  <path d="M372 544 Q376.4 561.6 394 566 Q376.4 570.4 372 588 Q367.6 570.4 350 566 Q367.6 561.6 372 544 Z" fill="#FFD65C" opacity="0.95"/><path d="M654 724 Q657.6 738.4 672 742 Q657.6 745.6 654 760 Q650.4 745.6 636 742 Q650.4 738.4 654 724 Z" fill="#FFD65C" opacity="0.9"/><path d="M636 534 Q638.8 545.2 650 548 Q638.8 550.8 636 562 Q633.2 550.8 622 548 Q633.2 545.2 636 534 Z" fill="#FFE28A" opacity="0.95"/>
+</g>
+<g id="lid">
+  <rect x="308" y="298" width="408" height="116" rx="58" fill="#FF8A73"/>
+  <rect x="308" y="366" width="408" height="48" rx="24" fill="#E8735C" opacity=".55"/>
+  <rect x="356" y="322" width="120" height="22" rx="11" fill="#FFD0C4" opacity=".85"/>
+</g>
+</svg>
+</div><span class="cap">圆形遮罩</span></div>
+      <div class="sz"><div class="rounded r60 gray"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 B：星星罐与嫩芽">
+<title>星芽图标概念 B · 星星罐与嫩芽（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#FFF3D6"/>
+  <circle cx="512" cy="560" r="430" fill="#FFF9E8"/>
+  <g fill="#FFD65C" opacity=".7"><path d="M176 202 Q182.0 226.0 206 232 Q182.0 238.0 176 262 Q170.0 238.0 146 232 Q170.0 226.0 176 202 Z" fill="#FFC83D" opacity="0.75"/><path d="M856 194 Q861.2 214.8 882 220 Q861.2 225.2 856 246 Q850.8 225.2 830 220 Q850.8 214.8 856 194 Z" fill="#FFC83D" opacity="0.7"/><path d="M884 772 Q888.0 788.0 904 792 Q888.0 796.0 884 812 Q880.0 796.0 864 792 Q880.0 788.0 884 772 Z" fill="#FFC83D" opacity="0.6"/><path d="M146 764 Q149.6 778.4 164 782 Q149.6 785.6 146 800 Q142.4 785.6 128 782 Q142.4 778.4 146 764 Z" fill="#FFC83D" opacity="0.6"/></g>
+</g>
+<g id="sprout">
+  <g transform="translate(498 326) rotate(-42) scale(3.15)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.0" stroke-linecap="round"/></g>
+  <g transform="translate(526 326) rotate(42) scale(3.15)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.0" stroke-linecap="round"/></g>
+</g>
+<g id="jar">
+  <rect x="288" y="404" width="448" height="468" rx="112" fill="#EAF6FB" stroke="#A9D9E8" stroke-width="18"/>
+  <path d="M300 790 Q512 852 724 790 L724 772 Q724 814 672 826 Q512 872 352 826 Q300 814 300 772 Z" fill="#D6ECF5" opacity=".85"/>
+  <path d="M352 520 Q326 630 348 730" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" opacity=".95"/>
+  <polygon points="512.0,526.0 547.9,598.6 628.0,610.3 570.0,666.9 583.7,746.7 512.0,709.0 440.3,746.7 454.0,666.9 396.0,610.3 476.1,598.6" fill="#FFC83D" stroke="#E79A00" stroke-width="24" stroke-linejoin="round"/>
+  <circle cx="474" cy="610" r="18" fill="#FFE9A8" opacity=".95"/>
+  <path d="M372 544 Q376.4 561.6 394 566 Q376.4 570.4 372 588 Q367.6 570.4 350 566 Q367.6 561.6 372 544 Z" fill="#FFD65C" opacity="0.95"/><path d="M654 724 Q657.6 738.4 672 742 Q657.6 745.6 654 760 Q650.4 745.6 636 742 Q650.4 738.4 654 724 Z" fill="#FFD65C" opacity="0.9"/><path d="M636 534 Q638.8 545.2 650 548 Q638.8 550.8 636 562 Q633.2 550.8 622 548 Q633.2 545.2 636 534 Z" fill="#FFE28A" opacity="0.95"/>
+</g>
+<g id="lid">
+  <rect x="308" y="298" width="408" height="116" rx="58" fill="#FF8A73"/>
+  <rect x="308" y="366" width="408" height="48" rx="24" fill="#E8735C" opacity=".55"/>
+  <rect x="356" y="322" width="120" height="22" rx="11" fill="#FFD0C4" opacity=".85"/>
+</g>
+</svg>
+</div><span class="cap">去色</span></div>
+    </div>
+    <div class="homes">
+      <div class="home light"><div class="appicon"><div class="rounded r60"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 B：星星罐与嫩芽">
+<title>星芽图标概念 B · 星星罐与嫩芽（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#FFF3D6"/>
+  <circle cx="512" cy="560" r="430" fill="#FFF9E8"/>
+  <g fill="#FFD65C" opacity=".7"><path d="M176 202 Q182.0 226.0 206 232 Q182.0 238.0 176 262 Q170.0 238.0 146 232 Q170.0 226.0 176 202 Z" fill="#FFC83D" opacity="0.75"/><path d="M856 194 Q861.2 214.8 882 220 Q861.2 225.2 856 246 Q850.8 225.2 830 220 Q850.8 214.8 856 194 Z" fill="#FFC83D" opacity="0.7"/><path d="M884 772 Q888.0 788.0 904 792 Q888.0 796.0 884 812 Q880.0 796.0 864 792 Q880.0 788.0 884 772 Z" fill="#FFC83D" opacity="0.6"/><path d="M146 764 Q149.6 778.4 164 782 Q149.6 785.6 146 800 Q142.4 785.6 128 782 Q142.4 778.4 146 764 Z" fill="#FFC83D" opacity="0.6"/></g>
+</g>
+<g id="sprout">
+  <g transform="translate(498 326) rotate(-42) scale(3.15)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.0" stroke-linecap="round"/></g>
+  <g transform="translate(526 326) rotate(42) scale(3.15)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.0" stroke-linecap="round"/></g>
+</g>
+<g id="jar">
+  <rect x="288" y="404" width="448" height="468" rx="112" fill="#EAF6FB" stroke="#A9D9E8" stroke-width="18"/>
+  <path d="M300 790 Q512 852 724 790 L724 772 Q724 814 672 826 Q512 872 352 826 Q300 814 300 772 Z" fill="#D6ECF5" opacity=".85"/>
+  <path d="M352 520 Q326 630 348 730" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" opacity=".95"/>
+  <polygon points="512.0,526.0 547.9,598.6 628.0,610.3 570.0,666.9 583.7,746.7 512.0,709.0 440.3,746.7 454.0,666.9 396.0,610.3 476.1,598.6" fill="#FFC83D" stroke="#E79A00" stroke-width="24" stroke-linejoin="round"/>
+  <circle cx="474" cy="610" r="18" fill="#FFE9A8" opacity=".95"/>
+  <path d="M372 544 Q376.4 561.6 394 566 Q376.4 570.4 372 588 Q367.6 570.4 350 566 Q367.6 561.6 372 544 Z" fill="#FFD65C" opacity="0.95"/><path d="M654 724 Q657.6 738.4 672 742 Q657.6 745.6 654 760 Q650.4 745.6 636 742 Q650.4 738.4 654 724 Z" fill="#FFD65C" opacity="0.9"/><path d="M636 534 Q638.8 545.2 650 548 Q638.8 550.8 636 562 Q633.2 550.8 622 548 Q633.2 545.2 636 534 Z" fill="#FFE28A" opacity="0.95"/>
+</g>
+<g id="lid">
+  <rect x="308" y="298" width="408" height="116" rx="58" fill="#FF8A73"/>
+  <rect x="308" y="366" width="408" height="48" rx="24" fill="#E8735C" opacity=".55"/>
+  <rect x="356" y="322" width="120" height="22" rx="11" fill="#FFD0C4" opacity=".85"/>
+</g>
+</svg>
+</div><span>星芽</span></div><div class="ghost"></div><div class="ghost"></div></div>
+      <div class="home dark"><div class="appicon"><div class="rounded r60"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 B：星星罐与嫩芽">
+<title>星芽图标概念 B · 星星罐与嫩芽（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#FFF3D6"/>
+  <circle cx="512" cy="560" r="430" fill="#FFF9E8"/>
+  <g fill="#FFD65C" opacity=".7"><path d="M176 202 Q182.0 226.0 206 232 Q182.0 238.0 176 262 Q170.0 238.0 146 232 Q170.0 226.0 176 202 Z" fill="#FFC83D" opacity="0.75"/><path d="M856 194 Q861.2 214.8 882 220 Q861.2 225.2 856 246 Q850.8 225.2 830 220 Q850.8 214.8 856 194 Z" fill="#FFC83D" opacity="0.7"/><path d="M884 772 Q888.0 788.0 904 792 Q888.0 796.0 884 812 Q880.0 796.0 864 792 Q880.0 788.0 884 772 Z" fill="#FFC83D" opacity="0.6"/><path d="M146 764 Q149.6 778.4 164 782 Q149.6 785.6 146 800 Q142.4 785.6 128 782 Q142.4 778.4 146 764 Z" fill="#FFC83D" opacity="0.6"/></g>
+</g>
+<g id="sprout">
+  <g transform="translate(498 326) rotate(-42) scale(3.15)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.0" stroke-linecap="round"/></g>
+  <g transform="translate(526 326) rotate(42) scale(3.15)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.0" stroke-linecap="round"/></g>
+</g>
+<g id="jar">
+  <rect x="288" y="404" width="448" height="468" rx="112" fill="#EAF6FB" stroke="#A9D9E8" stroke-width="18"/>
+  <path d="M300 790 Q512 852 724 790 L724 772 Q724 814 672 826 Q512 872 352 826 Q300 814 300 772 Z" fill="#D6ECF5" opacity=".85"/>
+  <path d="M352 520 Q326 630 348 730" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" opacity=".95"/>
+  <polygon points="512.0,526.0 547.9,598.6 628.0,610.3 570.0,666.9 583.7,746.7 512.0,709.0 440.3,746.7 454.0,666.9 396.0,610.3 476.1,598.6" fill="#FFC83D" stroke="#E79A00" stroke-width="24" stroke-linejoin="round"/>
+  <circle cx="474" cy="610" r="18" fill="#FFE9A8" opacity=".95"/>
+  <path d="M372 544 Q376.4 561.6 394 566 Q376.4 570.4 372 588 Q367.6 570.4 350 566 Q367.6 561.6 372 544 Z" fill="#FFD65C" opacity="0.95"/><path d="M654 724 Q657.6 738.4 672 742 Q657.6 745.6 654 760 Q650.4 745.6 636 742 Q650.4 738.4 654 724 Z" fill="#FFD65C" opacity="0.9"/><path d="M636 534 Q638.8 545.2 650 548 Q638.8 550.8 636 562 Q633.2 550.8 622 548 Q633.2 545.2 636 534 Z" fill="#FFE28A" opacity="0.95"/>
+</g>
+<g id="lid">
+  <rect x="308" y="298" width="408" height="116" rx="58" fill="#FF8A73"/>
+  <rect x="308" y="366" width="408" height="48" rx="24" fill="#E8735C" opacity=".55"/>
+  <rect x="356" y="322" width="120" height="22" rx="11" fill="#FFD0C4" opacity=".85"/>
+</g>
+</svg>
+</div><span>星芽</span></div><div class="ghost"></div><div class="ghost"></div></div>
+    </div>
+    <p class="desc">奶油色背景上是圆润的玻璃星星罐，罐里装着一颗金色小星，罐口长出两片绿叶，罐盖为珊瑚色；构图居中、留白充足。</p>
+    <p class="meta"><b>优点</b> 直接解释核心规则，画面有故事感。　<b>注意</b> 元素偏多，缩到 40px 时细节弱于 A。</p>
+  </section>
+  <section class="concept" data-code="C">
+    <div class="chead"><span class="code">C</span><div><h2>星芽符号</h2><p class="tag">极简品牌符号</p></div></div>
+    <div class="showrow">
+      <div class="sz"><div class="rounded r200"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 C：星芽符号">
+<title>星芽图标概念 C · 星芽符号（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#1B7A5F"/>
+  <circle cx="512" cy="548" r="436" fill="#25876C" opacity=".8"/>
+  <g fill="#FFE28A" opacity=".55"><path d="M206 220 Q212.0 244.0 236 250 Q212.0 256.0 206 280 Q200.0 256.0 176 250 Q200.0 244.0 206 220 Z" fill="#FFE28A" opacity="0.8"/><path d="M836 238 Q840.8 257.2 860 262 Q840.8 266.8 836 286 Q831.2 266.8 812 262 Q831.2 257.2 836 238 Z" fill="#FFE28A" opacity="0.7"/><path d="M826 770 Q830.0 786.0 846 790 Q830.0 794.0 826 810 Q822.0 794.0 806 790 Q822.0 786.0 826 770 Z" fill="#FFE28A" opacity="0.6"/></g>
+</g>
+<g id="symbol">
+  <g transform="translate(496 372) rotate(-40) scale(3.5)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#A9E0BE"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.4" stroke-linecap="round"/></g>
+  <g transform="translate(528 372) rotate(40) scale(3.5)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#A9E0BE"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.4" stroke-linecap="round"/></g>
+  <polygon points="512.0,290.0 604.3,465.0 799.2,498.7 661.4,640.5 689.5,836.3 512.0,749.0 334.5,836.3 362.6,640.5 224.8,498.7 419.7,465.0" fill="#FFC83D" stroke="#E79A00" stroke-width="28" stroke-linejoin="round"/>
+  <polygon points="512.0,442.0 557.8,528.9 654.7,545.6 586.2,616.1 600.2,713.4 512.0,670.0 423.8,713.4 437.8,616.1 369.3,545.6 466.2,528.9" fill="#FFD65C" opacity=".5"/>
+  <circle cx="448" cy="524" r="26" fill="#FFE9A8" opacity=".95"/>
+</g>
+</svg>
+</div><span class="cap">圆角遮罩模拟 · 1024 母版缩略</span></div>
+    </div>
+    <div class="sizes">
+      <div class="sz"><div class="rounded r120"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 C：星芽符号">
+<title>星芽图标概念 C · 星芽符号（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#1B7A5F"/>
+  <circle cx="512" cy="548" r="436" fill="#25876C" opacity=".8"/>
+  <g fill="#FFE28A" opacity=".55"><path d="M206 220 Q212.0 244.0 236 250 Q212.0 256.0 206 280 Q200.0 256.0 176 250 Q200.0 244.0 206 220 Z" fill="#FFE28A" opacity="0.8"/><path d="M836 238 Q840.8 257.2 860 262 Q840.8 266.8 836 286 Q831.2 266.8 812 262 Q831.2 257.2 836 238 Z" fill="#FFE28A" opacity="0.7"/><path d="M826 770 Q830.0 786.0 846 790 Q830.0 794.0 826 810 Q822.0 794.0 806 790 Q822.0 786.0 826 770 Z" fill="#FFE28A" opacity="0.6"/></g>
+</g>
+<g id="symbol">
+  <g transform="translate(496 372) rotate(-40) scale(3.5)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#A9E0BE"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.4" stroke-linecap="round"/></g>
+  <g transform="translate(528 372) rotate(40) scale(3.5)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#A9E0BE"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.4" stroke-linecap="round"/></g>
+  <polygon points="512.0,290.0 604.3,465.0 799.2,498.7 661.4,640.5 689.5,836.3 512.0,749.0 334.5,836.3 362.6,640.5 224.8,498.7 419.7,465.0" fill="#FFC83D" stroke="#E79A00" stroke-width="28" stroke-linejoin="round"/>
+  <polygon points="512.0,442.0 557.8,528.9 654.7,545.6 586.2,616.1 600.2,713.4 512.0,670.0 423.8,713.4 437.8,616.1 369.3,545.6 466.2,528.9" fill="#FFD65C" opacity=".5"/>
+  <circle cx="448" cy="524" r="26" fill="#FFE9A8" opacity=".95"/>
+</g>
+</svg>
+</div><span class="cap">120</span></div>
+      <div class="sz"><div class="rounded r60"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 C：星芽符号">
+<title>星芽图标概念 C · 星芽符号（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#1B7A5F"/>
+  <circle cx="512" cy="548" r="436" fill="#25876C" opacity=".8"/>
+  <g fill="#FFE28A" opacity=".55"><path d="M206 220 Q212.0 244.0 236 250 Q212.0 256.0 206 280 Q200.0 256.0 176 250 Q200.0 244.0 206 220 Z" fill="#FFE28A" opacity="0.8"/><path d="M836 238 Q840.8 257.2 860 262 Q840.8 266.8 836 286 Q831.2 266.8 812 262 Q831.2 257.2 836 238 Z" fill="#FFE28A" opacity="0.7"/><path d="M826 770 Q830.0 786.0 846 790 Q830.0 794.0 826 810 Q822.0 794.0 806 790 Q822.0 786.0 826 770 Z" fill="#FFE28A" opacity="0.6"/></g>
+</g>
+<g id="symbol">
+  <g transform="translate(496 372) rotate(-40) scale(3.5)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#A9E0BE"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.4" stroke-linecap="round"/></g>
+  <g transform="translate(528 372) rotate(40) scale(3.5)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#A9E0BE"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.4" stroke-linecap="round"/></g>
+  <polygon points="512.0,290.0 604.3,465.0 799.2,498.7 661.4,640.5 689.5,836.3 512.0,749.0 334.5,836.3 362.6,640.5 224.8,498.7 419.7,465.0" fill="#FFC83D" stroke="#E79A00" stroke-width="28" stroke-linejoin="round"/>
+  <polygon points="512.0,442.0 557.8,528.9 654.7,545.6 586.2,616.1 600.2,713.4 512.0,670.0 423.8,713.4 437.8,616.1 369.3,545.6 466.2,528.9" fill="#FFD65C" opacity=".5"/>
+  <circle cx="448" cy="524" r="26" fill="#FFE9A8" opacity=".95"/>
+</g>
+</svg>
+</div><span class="cap">60</span></div>
+      <div class="sz"><div class="rounded r40"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 C：星芽符号">
+<title>星芽图标概念 C · 星芽符号（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#1B7A5F"/>
+  <circle cx="512" cy="548" r="436" fill="#25876C" opacity=".8"/>
+  <g fill="#FFE28A" opacity=".55"><path d="M206 220 Q212.0 244.0 236 250 Q212.0 256.0 206 280 Q200.0 256.0 176 250 Q200.0 244.0 206 220 Z" fill="#FFE28A" opacity="0.8"/><path d="M836 238 Q840.8 257.2 860 262 Q840.8 266.8 836 286 Q831.2 266.8 812 262 Q831.2 257.2 836 238 Z" fill="#FFE28A" opacity="0.7"/><path d="M826 770 Q830.0 786.0 846 790 Q830.0 794.0 826 810 Q822.0 794.0 806 790 Q822.0 786.0 826 770 Z" fill="#FFE28A" opacity="0.6"/></g>
+</g>
+<g id="symbol">
+  <g transform="translate(496 372) rotate(-40) scale(3.5)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#A9E0BE"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.4" stroke-linecap="round"/></g>
+  <g transform="translate(528 372) rotate(40) scale(3.5)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#A9E0BE"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.4" stroke-linecap="round"/></g>
+  <polygon points="512.0,290.0 604.3,465.0 799.2,498.7 661.4,640.5 689.5,836.3 512.0,749.0 334.5,836.3 362.6,640.5 224.8,498.7 419.7,465.0" fill="#FFC83D" stroke="#E79A00" stroke-width="28" stroke-linejoin="round"/>
+  <polygon points="512.0,442.0 557.8,528.9 654.7,545.6 586.2,616.1 600.2,713.4 512.0,670.0 423.8,713.4 437.8,616.1 369.3,545.6 466.2,528.9" fill="#FFD65C" opacity=".5"/>
+  <circle cx="448" cy="524" r="26" fill="#FFE9A8" opacity=".95"/>
+</g>
+</svg>
+</div><span class="cap">40</span></div>
+      <div class="sz"><div class="circle r60"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 C：星芽符号">
+<title>星芽图标概念 C · 星芽符号（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#1B7A5F"/>
+  <circle cx="512" cy="548" r="436" fill="#25876C" opacity=".8"/>
+  <g fill="#FFE28A" opacity=".55"><path d="M206 220 Q212.0 244.0 236 250 Q212.0 256.0 206 280 Q200.0 256.0 176 250 Q200.0 244.0 206 220 Z" fill="#FFE28A" opacity="0.8"/><path d="M836 238 Q840.8 257.2 860 262 Q840.8 266.8 836 286 Q831.2 266.8 812 262 Q831.2 257.2 836 238 Z" fill="#FFE28A" opacity="0.7"/><path d="M826 770 Q830.0 786.0 846 790 Q830.0 794.0 826 810 Q822.0 794.0 806 790 Q822.0 786.0 826 770 Z" fill="#FFE28A" opacity="0.6"/></g>
+</g>
+<g id="symbol">
+  <g transform="translate(496 372) rotate(-40) scale(3.5)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#A9E0BE"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.4" stroke-linecap="round"/></g>
+  <g transform="translate(528 372) rotate(40) scale(3.5)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#A9E0BE"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.4" stroke-linecap="round"/></g>
+  <polygon points="512.0,290.0 604.3,465.0 799.2,498.7 661.4,640.5 689.5,836.3 512.0,749.0 334.5,836.3 362.6,640.5 224.8,498.7 419.7,465.0" fill="#FFC83D" stroke="#E79A00" stroke-width="28" stroke-linejoin="round"/>
+  <polygon points="512.0,442.0 557.8,528.9 654.7,545.6 586.2,616.1 600.2,713.4 512.0,670.0 423.8,713.4 437.8,616.1 369.3,545.6 466.2,528.9" fill="#FFD65C" opacity=".5"/>
+  <circle cx="448" cy="524" r="26" fill="#FFE9A8" opacity=".95"/>
+</g>
+</svg>
+</div><span class="cap">圆形遮罩</span></div>
+      <div class="sz"><div class="rounded r60 gray"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 C：星芽符号">
+<title>星芽图标概念 C · 星芽符号（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#1B7A5F"/>
+  <circle cx="512" cy="548" r="436" fill="#25876C" opacity=".8"/>
+  <g fill="#FFE28A" opacity=".55"><path d="M206 220 Q212.0 244.0 236 250 Q212.0 256.0 206 280 Q200.0 256.0 176 250 Q200.0 244.0 206 220 Z" fill="#FFE28A" opacity="0.8"/><path d="M836 238 Q840.8 257.2 860 262 Q840.8 266.8 836 286 Q831.2 266.8 812 262 Q831.2 257.2 836 238 Z" fill="#FFE28A" opacity="0.7"/><path d="M826 770 Q830.0 786.0 846 790 Q830.0 794.0 826 810 Q822.0 794.0 806 790 Q822.0 786.0 826 770 Z" fill="#FFE28A" opacity="0.6"/></g>
+</g>
+<g id="symbol">
+  <g transform="translate(496 372) rotate(-40) scale(3.5)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#A9E0BE"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.4" stroke-linecap="round"/></g>
+  <g transform="translate(528 372) rotate(40) scale(3.5)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#A9E0BE"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.4" stroke-linecap="round"/></g>
+  <polygon points="512.0,290.0 604.3,465.0 799.2,498.7 661.4,640.5 689.5,836.3 512.0,749.0 334.5,836.3 362.6,640.5 224.8,498.7 419.7,465.0" fill="#FFC83D" stroke="#E79A00" stroke-width="28" stroke-linejoin="round"/>
+  <polygon points="512.0,442.0 557.8,528.9 654.7,545.6 586.2,616.1 600.2,713.4 512.0,670.0 423.8,713.4 437.8,616.1 369.3,545.6 466.2,528.9" fill="#FFD65C" opacity=".5"/>
+  <circle cx="448" cy="524" r="26" fill="#FFE9A8" opacity=".95"/>
+</g>
+</svg>
+</div><span class="cap">去色</span></div>
+    </div>
+    <div class="homes">
+      <div class="home light"><div class="appicon"><div class="rounded r60"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 C：星芽符号">
+<title>星芽图标概念 C · 星芽符号（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#1B7A5F"/>
+  <circle cx="512" cy="548" r="436" fill="#25876C" opacity=".8"/>
+  <g fill="#FFE28A" opacity=".55"><path d="M206 220 Q212.0 244.0 236 250 Q212.0 256.0 206 280 Q200.0 256.0 176 250 Q200.0 244.0 206 220 Z" fill="#FFE28A" opacity="0.8"/><path d="M836 238 Q840.8 257.2 860 262 Q840.8 266.8 836 286 Q831.2 266.8 812 262 Q831.2 257.2 836 238 Z" fill="#FFE28A" opacity="0.7"/><path d="M826 770 Q830.0 786.0 846 790 Q830.0 794.0 826 810 Q822.0 794.0 806 790 Q822.0 786.0 826 770 Z" fill="#FFE28A" opacity="0.6"/></g>
+</g>
+<g id="symbol">
+  <g transform="translate(496 372) rotate(-40) scale(3.5)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#A9E0BE"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.4" stroke-linecap="round"/></g>
+  <g transform="translate(528 372) rotate(40) scale(3.5)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#A9E0BE"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.4" stroke-linecap="round"/></g>
+  <polygon points="512.0,290.0 604.3,465.0 799.2,498.7 661.4,640.5 689.5,836.3 512.0,749.0 334.5,836.3 362.6,640.5 224.8,498.7 419.7,465.0" fill="#FFC83D" stroke="#E79A00" stroke-width="28" stroke-linejoin="round"/>
+  <polygon points="512.0,442.0 557.8,528.9 654.7,545.6 586.2,616.1 600.2,713.4 512.0,670.0 423.8,713.4 437.8,616.1 369.3,545.6 466.2,528.9" fill="#FFD65C" opacity=".5"/>
+  <circle cx="448" cy="524" r="26" fill="#FFE9A8" opacity=".95"/>
+</g>
+</svg>
+</div><span>星芽</span></div><div class="ghost"></div><div class="ghost"></div></div>
+      <div class="home dark"><div class="appicon"><div class="rounded r60"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 C：星芽符号">
+<title>星芽图标概念 C · 星芽符号（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#1B7A5F"/>
+  <circle cx="512" cy="548" r="436" fill="#25876C" opacity=".8"/>
+  <g fill="#FFE28A" opacity=".55"><path d="M206 220 Q212.0 244.0 236 250 Q212.0 256.0 206 280 Q200.0 256.0 176 250 Q200.0 244.0 206 220 Z" fill="#FFE28A" opacity="0.8"/><path d="M836 238 Q840.8 257.2 860 262 Q840.8 266.8 836 286 Q831.2 266.8 812 262 Q831.2 257.2 836 238 Z" fill="#FFE28A" opacity="0.7"/><path d="M826 770 Q830.0 786.0 846 790 Q830.0 794.0 826 810 Q822.0 794.0 806 790 Q822.0 786.0 826 770 Z" fill="#FFE28A" opacity="0.6"/></g>
+</g>
+<g id="symbol">
+  <g transform="translate(496 372) rotate(-40) scale(3.5)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#A9E0BE"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.4" stroke-linecap="round"/></g>
+  <g transform="translate(528 372) rotate(40) scale(3.5)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#A9E0BE"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.4" stroke-linecap="round"/></g>
+  <polygon points="512.0,290.0 604.3,465.0 799.2,498.7 661.4,640.5 689.5,836.3 512.0,749.0 334.5,836.3 362.6,640.5 224.8,498.7 419.7,465.0" fill="#FFC83D" stroke="#E79A00" stroke-width="28" stroke-linejoin="round"/>
+  <polygon points="512.0,442.0 557.8,528.9 654.7,545.6 586.2,616.1 600.2,713.4 512.0,670.0 423.8,713.4 437.8,616.1 369.3,545.6 466.2,528.9" fill="#FFD65C" opacity=".5"/>
+  <circle cx="448" cy="524" r="26" fill="#FFE9A8" opacity=".95"/>
+</g>
+</svg>
+</div><span>星芽</span></div><div class="ghost"></div><div class="ghost"></div></div>
+    </div>
+    <p class="desc">一颗圆角五角星，顶部星尖顺势长出两片叶子；深叶绿底，无脸部。</p>
+    <p class="meta"><b>优点</b> 干净、缩放稳定、延展性好，可用于启动页、备份文件图标。　<b>注意</b> 对孩子的温度较弱，与芽芽角色关联弱。</p>
+  </section></div>
+  <footer class="foot">
+    <b>怎么选：</b>回复「图标选 A / B / C」（可附微调意见）即可；未选前不并行维护其他方案。三套概念均已按 6.1 约束绘制：母版不含文字 / 字母 / 数字，最小线宽 ≥ 8px（母版像素），颜色取自设计令牌或其同色系派生，主体轮廓在 40px 下可辨；圆角遮罩、圆形遮罩与浅 / 深壁纸模拟均无关键元素被裁切。<br>
+    <b>文件：</b>本页 <code>assets/icons/icon-concepts.html</code>（零依赖、零外链，可直接用 iPad Safari 打开）；概念母版 <code>assets/icons/concepts/icon-A.svg</code>、<code>icon-B.svg</code>、<code>icon-C.svg</code>；预览图 <code>assets/icons/icon-concepts.png</code>。选定后精修并导出 <code>icon.svg</code>、<code>icon-1024.png</code>、<code>icon-512.png</code>、<code>icon-512-maskable.png</code>、<code>icon-192.png</code>、<code>apple-touch-icon-180/167/152.png</code>、<code>icon-256.png</code>、<code>favicon-32.png</code>、<code>icon-preview.html</code>、<code>icon-preview.png</code> 与最小 <code>manifest.webmanifest</code>。
+  </footer>
+</div>
+</body>
+</html>

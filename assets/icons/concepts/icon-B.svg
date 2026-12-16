@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 B：星星罐与嫩芽">
+<title>星芽图标概念 B · 星星罐与嫩芽（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#FFF3D6"/>
+  <circle cx="512" cy="560" r="430" fill="#FFF9E8"/>
+  <g fill="#FFD65C" opacity=".7"><path d="M176 202 Q182.0 226.0 206 232 Q182.0 238.0 176 262 Q170.0 238.0 146 232 Q170.0 226.0 176 202 Z" fill="#FFC83D" opacity="0.75"/><path d="M856 194 Q861.2 214.8 882 220 Q861.2 225.2 856 246 Q850.8 225.2 830 220 Q850.8 214.8 856 194 Z" fill="#FFC83D" opacity="0.7"/><path d="M884 772 Q888.0 788.0 904 792 Q888.0 796.0 884 812 Q880.0 796.0 864 792 Q880.0 788.0 884 772 Z" fill="#FFC83D" opacity="0.6"/><path d="M146 764 Q149.6 778.4 164 782 Q149.6 785.6 146 800 Q142.4 785.6 128 782 Q142.4 778.4 146 764 Z" fill="#FFC83D" opacity="0.6"/></g>
+</g>
+<g id="sprout">
+  <g transform="translate(498 326) rotate(-42) scale(3.15)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.0" stroke-linecap="round"/></g>
+  <g transform="translate(526 326) rotate(42) scale(3.15)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.0" stroke-linecap="round"/></g>
+</g>
+<g id="jar">
+  <rect x="288" y="404" width="448" height="468" rx="112" fill="#EAF6FB" stroke="#A9D9E8" stroke-width="18"/>
+  <path d="M300 790 Q512 852 724 790 L724 772 Q724 814 672 826 Q512 872 352 826 Q300 814 300 772 Z" fill="#D6ECF5" opacity=".85"/>
+  <path d="M352 520 Q326 630 348 730" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" opacity=".95"/>
+  <polygon points="512.0,526.0 547.9,598.6 628.0,610.3 570.0,666.9 583.7,746.7 512.0,709.0 440.3,746.7 454.0,666.9 396.0,610.3 476.1,598.6" fill="#FFC83D" stroke="#E79A00" stroke-width="24" stroke-linejoin="round"/>
+  <circle cx="474" cy="610" r="18" fill="#FFE9A8" opacity=".95"/>
+  <path d="M372 544 Q376.4 561.6 394 566 Q376.4 570.4 372 588 Q367.6 570.4 350 566 Q367.6 561.6 372 544 Z" fill="#FFD65C" opacity="0.95"/><path d="M654 724 Q657.6 738.4 672 742 Q657.6 745.6 654 760 Q650.4 745.6 636 742 Q650.4 738.4 654 724 Z" fill="#FFD65C" opacity="0.9"/><path d="M636 534 Q638.8 545.2 650 548 Q638.8 550.8 636 562 Q633.2 550.8 622 548 Q633.2 545.2 636 534 Z" fill="#FFE28A" opacity="0.95"/>
+</g>
+<g id="lid">
+  <rect x="308" y="298" width="408" height="116" rx="58" fill="#FF8A73"/>
+  <rect x="308" y="366" width="408" height="48" rx="24" fill="#E8735C" opacity=".55"/>
+  <rect x="356" y="322" width="120" height="22" rx="11" fill="#FFD0C4" opacity=".85"/>
+</g>
+</svg>

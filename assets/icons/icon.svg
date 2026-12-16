@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="星芽应用图标概念 A：芽芽头像">
+<title>星芽图标概念 A · 芽芽头像（1024×1024 母版，不烘焙圆角）</title>
+<g id="bg">
+  <rect width="1024" height="1024" fill="#1E896B"/>
+  <circle cx="512" cy="548" r="432" fill="#259476" opacity=".7"/>
+  <path d="M0 792 C220 726 430 760 630 782 C812 802 930 760 1024 738 L1024 1024 L0 1024 Z" fill="#1B7A5F" opacity=".62"/>
+</g>
+<g id="deco" fill="#FFC83D" opacity=".55">
+  <path d="M178 180 Q184.8 207.2 212 214 Q184.8 220.8 178 248 Q171.2 220.8 144 214 Q171.2 207.2 178 180 Z" fill="#FFE28A" opacity="0.8"/><path d="M860 216 Q865.6 238.4 888 244 Q865.6 249.6 860 272 Q854.4 249.6 832 244 Q854.4 238.4 860 216 Z" fill="#FFE28A" opacity="0.7"/><path d="M884 720 Q888.4 737.6 906 742 Q888.4 746.4 884 764 Q879.6 746.4 862 742 Q879.6 737.6 884 720 Z" fill="#FFE28A" opacity="0.65"/><path d="M140 680 Q144.0 696.0 160 700 Q144.0 704.0 140 720 Q136.0 704.0 120 700 Q136.0 696.0 140 680 Z" fill="#FFE28A" opacity="0.6"/>
+</g>
+<g id="yaya">
+  <g id="leaf-ears">
+    <g transform="translate(286 668) rotate(-66) scale(2.35)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="5.4" stroke-linecap="round"/></g>
+    <g transform="translate(738 668) rotate(66) scale(2.35)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="5.4" stroke-linecap="round"/></g>
+  </g>
+  <g id="body">
+    <ellipse cx="512" cy="604" rx="288" ry="262" fill="#FFF3D6"/>
+    <ellipse cx="512" cy="768" rx="212" ry="78" fill="#F3DFB8" opacity=".8"/>
+    <ellipse cx="512" cy="436" rx="156" ry="66" fill="#FFFFFF" opacity=".38"/>
+  </g>
+  <g id="blush">
+    <ellipse cx="292" cy="694" rx="62" ry="36" fill="#FF8A73" opacity=".62"/>
+    <ellipse cx="732" cy="694" rx="62" ry="36" fill="#FF8A73" opacity=".62"/>
+  </g>
+  <g id="eyes">
+    <circle cx="408" cy="612" r="42" fill="#2D2A4A"/><circle cx="394" cy="597" r="15" fill="#FFFFFF"/>
+    <circle cx="616" cy="612" r="42" fill="#2D2A4A"/><circle cx="602" cy="597" r="15" fill="#FFFFFF"/>
+  </g>
+  <g id="mouth">
+    <path d="M454 700 Q512 758 570 700" fill="none" stroke="#2D2A4A" stroke-width="26" stroke-linecap="round"/>
+  </g>
+  <g id="sprout">
+    <g transform="translate(482 398) rotate(-42) scale(3.05)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.2" stroke-linecap="round"/></g>
+    <g transform="translate(542 398) rotate(42) scale(3.05)"><path d="M0 0 C-20 -9 -23 -34 0 -46 C23 -34 20 -9 0 0Z" fill="#7BCFA8"/><path d="M0 -5 C1.5 -17 1.5 -39 0 -39" fill="none" stroke="#2F9E7D" stroke-width="6.2" stroke-linecap="round"/></g>
+    <polygon points="512.0,160.0 549.0,235.0 631.8,247.1 571.9,305.5 586.1,387.9 512.0,349.0 437.9,387.9 452.1,305.5 392.2,247.1 475.0,235.0" fill="#FFC83D" stroke="#E79A00" stroke-width="26" stroke-linejoin="round"/>
+    <circle cx="470" cy="252" r="20" fill="#FFE9A8" opacity=".95"/>
+  </g>
+</g>
+</svg>
