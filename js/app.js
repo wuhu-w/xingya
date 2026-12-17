@@ -508,13 +508,15 @@ function adjustSet(key, val) {
 }
 function adjustAmount(delta) {
   const m = UI.modal; if (!m || m.type !== 'adjust') return;
-  m.amount = Math.max(1, Math.min(99, (m.amount || 1) + delta));
+  const cur = m.amount === '' || m.amount == null || !Number.isFinite(Number(m.amount)) ? 1 : Number(m.amount);
+  m.amount = Math.max(1, Math.min(99, cur + delta));
   m.error = '';
   renderOverlay();
 }
 function adjustQuick(val) {
   const m = UI.modal; if (!m || m.type !== 'adjust') return;
-  m.amount = Math.max(1, Math.min(99, (m.amount || 1) + val));
+  const cur = m.amount === '' || m.amount == null || !Number.isFinite(Number(m.amount)) ? 1 : Number(m.amount);
+  m.amount = Math.max(1, Math.min(99, cur + val));
   m.error = '';
   renderOverlay();
 }
@@ -526,6 +528,8 @@ function adjustReason(val) {
 async function confirmAdjust() {
   const m = UI.modal;
   if (!m || m.type !== 'adjust') return;
+  if (m.amount === '' || m.amount == null || !Number.isFinite(Number(m.amount)) || Number(m.amount) < 1) { m.error = '请输入 1–99 之间的数量'; renderOverlay(); return; }
+  m.amount = Number(m.amount);
   const reason = String(m.reason || '').trim();
   const plan = planAdjust(state.facts, {
     account: m.account, direction: m.dir, delta: m.amount, reason, now: now(), id: newId('adj')
@@ -1060,7 +1064,9 @@ document.addEventListener('click', async (e) => {
     case 'form-step': if (UI.modal) {
         const f = el.dataset.field, d = parseInt(el.dataset.delta, 10);
         const min = 1, max = f === 'reward' ? (UI.modal.type === 'checkin-form' ? 5 : 10) : 99;
-        UI.modal[f] = Math.max(min, Math.min(max, (UI.modal[f] || min) + d));
+        const raw = UI.modal[f];
+        const cur = raw === '' || raw == null || !Number.isFinite(Number(raw)) ? min : Number(raw);
+        UI.modal[f] = Math.max(min, Math.min(max, cur + d));
         if (UI.modal.errors) delete UI.modal.errors[f];
         renderOverlay();
       } break;
@@ -1116,12 +1122,29 @@ document.addEventListener('input', (e) => {
   if (t.dataset.pin === 'phrase' && UI.pin) { UI.pin.phrase = t.value; return; }
   if (t.dataset.formNum && UI.modal) {
     const field = t.dataset.formNum;
-    const min = parseInt(t.dataset.min, 10) || 1;
     const max = parseInt(t.dataset.max, 10) || 99;
-    const digits = String(t.value).replace(/[^\d]/g, '').slice(0, String(max).length);
+    const digits = String(t.value).replace(/[^\d]/g, '');
+    let n = digits === '' ? null : parseInt(digits, 10);
+    if (n !== null && n > max) n = max;
     if (t.value !== digits) t.value = digits;
-    UI.modal[field] = digits === '' ? '' : Math.max(min, Math.min(max, parseInt(digits, 10)));
+    if (n !== null && String(n) !== digits) t.value = String(n);
+    UI.modal[field] = n === null ? '' : n;
     if (UI.modal.errors) delete UI.modal.errors[field];
+    if (UI.modal.type === 'adjust' && field === 'amount') {
+      const btn = document.querySelector('[data-act="confirm-adjust"]');
+      if (btn) btn.disabled = n === null || n < 1;
+      const pv = document.querySelector('[data-adjust-preview]');
+      if (pv) {
+        const accName = UI.modal.account === 'stars' ? '星星' : '成长星';
+        const unit = UI.modal.account === 'stars' ? '★' : '颗';
+        const sign = UI.modal.dir === 'inc' ? 1 : -1;
+        const base = UI.modal.account === 'stars' ? state.S : state.G;
+        const val = n === null ? 0 : n;
+        const raw = base + sign * val;
+        pv.textContent = (n === null || n < 1) ? '请输入 1–99 之间的数量' : raw < 0 ? `余额不足，最多可减少 ${base} ${unit}` : `调整后：${accName} ${raw}${unit}`;
+        pv.style.color = (n === null || n < 1 || raw < 0) ? '#9F2F2B' : '';
+      }
+    }
     return;
   }
   if (t.dataset.form && UI.modal) {

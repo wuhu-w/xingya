@@ -1,5 +1,5 @@
 /* 星芽 Service Worker：预缓存应用外壳、全部模块、图标、宠物与背景素材；不缓存任何音频 */
-const CACHE_VERSION = 'xingya-v1.0.0-10';
+const CACHE_VERSION = 'xingya-v1.0.0-11';
 const PRECACHE = [
   'index.html',
   'manifest.webmanifest',

@@ -654,8 +654,9 @@ function keypadHtml(act, fnLabel, fnAct, fnDisabled = false) {
 }
 /* 星星数量：点加减或直接键入数字（对家长更省事，不用连点 24 次） */
 function starNumInput(field, value, min, max, label) {
-  const v = Number.isFinite(Number(value)) ? Number(value) : min;
-  return `<div class="stepper-input"><input type="text" inputmode="numeric" pattern="[0-9]*" maxlength="${String(max).length}" data-form-num="${field}" data-min="${min}" data-max="${max}" value="${v}" aria-label="${label}（${min}–${max}）" autocomplete="off"><span class="unit" aria-hidden="true">★</span></div>`;
+  const n = Number(value);
+  const v = value !== '' && value != null && Number.isFinite(n) ? n : '';
+  return `<div class="stepper-input"><input type="text" inputmode="numeric" pattern="[0-9]*" data-form-num="${field}" data-min="${min}" data-max="${max}" value="${v}" aria-label="${label}（${min}–${max}）" autocomplete="off"><span class="unit" aria-hidden="true">★</span></div>`;
 }
 function refreshGuidePinDots() {
   const g = UI.guide;
@@ -825,9 +826,10 @@ function modalHtml() {
       <div class="modal-foot">${blocked ? `<button class="btn btn-secondary btn-md" data-act="close-modal">知道了</button>` : `<button class="btn btn-secondary btn-md" data-act="close-modal">再想想</button><button class="btn btn-danger-solid btn-md" data-act="confirm-revoke">确认撤销</button>`}</div>`, 'sm');
   }
   if (m.type === 'adjust') {
+    const amt = m.amount === '' || m.amount == null ? 0 : Number(m.amount) || 0;
     const sign = m.dir === 'inc' ? 1 : -1;
-    const raw = m.account === 'stars' ? state.S + sign * m.amount : state.G + sign * m.amount;
-    const invalid = raw < 0;
+    const raw = m.account === 'stars' ? state.S + sign * amt : state.G + sign * amt;
+    const invalid = raw < 0 || amt < 1;
     const unit = m.account === 'stars' ? '★' : '颗';
     const accName = m.account === 'stars' ? '星星' : '成长星';
     const reasonQuick = ['补录打卡', '活动奖励', '纠正误操作', '其他'];
@@ -835,10 +837,10 @@ function modalHtml() {
       <div class="modal-body">
         <div class="row wrap"><span class="field-label">账户</span><div class="seg" style="min-height:56px"><button class="${m.account === 'stars' ? 'active' : ''}" data-act="adjust-set" data-key="account" data-val="stars">${icon('star')}星星</button><button class="${m.account === 'growth' ? 'active' : ''}" data-act="adjust-set" data-key="account" data-val="growth">${icon('sprout')}成长星</button></div></div>
         <div class="row wrap"><span class="field-label">方向</span><div class="seg" style="min-height:56px"><button class="${m.dir === 'inc' ? 'active' : ''}" data-act="adjust-set" data-key="dir" data-val="inc">增加</button><button class="${m.dir === 'dec' ? 'active' : ''}" data-act="adjust-set" data-key="dir" data-val="dec">减少</button></div></div>
-        <div class="row wrap"><span class="field-label">数量</span><div class="stepper"><button data-act="adjust-amount" data-delta="-1" ${m.amount <= 1 ? 'disabled' : ''} aria-label="减少">−</button><span class="val">${m.amount}</span><button data-act="adjust-amount" data-delta="1" ${m.amount >= 99 ? 'disabled' : ''} aria-label="增加">+</button></div><div class="quick-opts"><button class="quick-opt" data-act="adjust-quick" data-val="1">+1</button><button class="quick-opt" data-act="adjust-quick" data-val="5">+5</button><button class="quick-opt" data-act="adjust-quick" data-val="10">+10</button></div></div>
+        <div class="row wrap"><span class="field-label">数量</span><div class="stepper"><button data-act="adjust-amount" data-delta="-1" ${amt <= 1 ? 'disabled' : ''} aria-label="减少">−</button>${starNumInput('amount', m.amount, 1, 99, '调整数量')}<button data-act="adjust-amount" data-delta="1" ${amt >= 99 ? 'disabled' : ''} aria-label="增加">+</button></div><div class="quick-opts"><button class="quick-opt" data-act="adjust-quick" data-val="1">+1</button><button class="quick-opt" data-act="adjust-quick" data-val="5">+5</button><button class="quick-opt" data-act="adjust-quick" data-val="10">+10</button></div></div>
         <div class="field ${m.error ? 'invalid' : ''}"><label>原因 <span class="req">*</span></label><div class="quick-opts">${reasonQuick.map((r) => `<button type="button" class="quick-opt ${m.reason === r ? 'active' : ''}" data-act="adjust-reason" data-val="${r}">${r}</button>`).join('')}</div><input class="input" data-form="reason" value="${esc(m.reason || '')}" maxlength="40" placeholder="请填写原因（1–40 字符）" aria-label="调整原因">${formError('reason', m.error)}</div>
         <div class="confirm-box" style="${invalid ? 'border-color:rgba(214,75,71,.45);background:#FFF9F8;color:#9F2F2B' : ''}">
-          <div>${invalid ? `<b>余额不足，最多可减少 ${m.account === 'stars' ? state.S : state.G} ${unit}</b>` : `调整后：${accName} <b>${raw}${unit}</b>`}</div>
+          <div data-adjust-preview>${amt < 1 ? '请输入 1–99 之间的数量' : invalid ? `余额不足，最多可减少 ${m.account === 'stars' ? state.S : state.G} ${unit}` : `调整后：${accName} ${raw}${unit}`}</div>
         </div>
       </div>
       <div class="modal-foot"><button class="btn btn-secondary btn-md" data-act="close-modal">取消</button><button class="btn btn-primary btn-md" data-act="confirm-adjust" ${invalid ? 'disabled' : ''}>保存调整</button></div>`, 'sm');
@@ -923,7 +925,7 @@ function renderOverlay() {
   if (UI.pin) html += pinOverlayHtml();
   else if (UI.evo) html += evoOverlayHtml();
   else if (UI.modal) html += modalHtml();
-  const nextKey = UI.pin ? `pin:${UI.pin.mode}:${UI.pin.step || ''}` : UI.evo ? 'evo' : UI.modal ? `modal:${UI.modal.type}:${UI.modal.mode || ''}:${UI.modal.id || ''}` : '';
+  const nextKey = UI.pin ? 'pin' : UI.evo ? 'evo' : UI.modal ? `modal:${UI.modal.type}:${UI.modal.mode || ''}:${UI.modal.id || ''}` : '';
   // 同一弹层内的局部刷新（PIN 输入、步进器、图标选择等）跳过入场动画，避免整层重播造成闪烁
   root.dataset.key = nextKey;
   root.classList.toggle('no-anim', !!nextKey && nextKey === prevKey);
