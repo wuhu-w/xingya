@@ -1,5 +1,5 @@
 /* 星芽 Service Worker：预缓存应用外壳、全部模块、图标、宠物与背景素材；不缓存任何音频 */
-const CACHE_VERSION = 'xingya-v1.0.0-6';
+const CACHE_VERSION = 'xingya-v1.0.0-10';
 const PRECACHE = [
   'index.html',
   'manifest.webmanifest',
@@ -112,7 +112,45 @@ const PRECACHE = [
   'assets/bgs/bg-ocean.jpg',
   'assets/bgs/bg-party.jpg',
   'assets/bgs/bg-rainbow.jpg',
-  'assets/bgs/bg-sunrise.jpg'
+  'assets/bgs/bg-sunrise.jpg',
+  'assets/icons/items/sunrise.png',
+  'assets/icons/items/brush.png',
+  'assets/icons/items/breakfast.png',
+  'assets/icons/items/book.png',
+  'assets/icons/items/pencil.png',
+  'assets/icons/items/run.png',
+  'assets/icons/items/bag.png',
+  'assets/icons/items/broom.png',
+  'assets/icons/items/heart.png',
+  'assets/icons/items/flower.png',
+  'assets/icons/items/music.png',
+  'assets/icons/items/bike.png',
+  'assets/icons/items/tv.png',
+  'assets/icons/items/story.png',
+  'assets/icons/items/cookie.png',
+  'assets/icons/items/crayon.png',
+  'assets/icons/items/gift.png',
+  'assets/icons/items/sparkle.png',
+  'assets/icons/items/star.png',
+  'assets/icons/items/home.png',
+  'assets/icons/items/user.png',
+  'assets/icons/items/clock.png',
+  'assets/icons/items/trophy.png',
+  'assets/icons/items/shield.png',
+  'assets/icons/items/water.png',
+  'assets/icons/items/bath.png',
+  'assets/icons/items/moon.png',
+  'assets/icons/items/paint.png',
+  'assets/icons/items/toys.png',
+  'assets/icons/items/abacus.png',
+  'assets/icons/items/abc.png',
+  'assets/icons/items/scissors.png',
+  'assets/icons/items/wave.png',
+  'assets/icons/items/dog.png',
+  'assets/icons/items/icecream.png',
+  'assets/icons/items/tent.png',
+  'assets/icons/items/movie.png',
+  'assets/icons/items/family.png'
 ];
 
 /* 离线就绪判定：应用外壳（页面 + 脚本 + 样式）必须全部缓存，图片等大资源逐项重试补齐 */

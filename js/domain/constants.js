@@ -71,18 +71,25 @@ export const BG_DEFAULT = 'candy';
 export const ICON_CHOICES = [
   'sunrise', 'brush', 'breakfast', 'book', 'pencil', 'run', 'bag', 'broom',
   'heart', 'flower', 'music', 'bike', 'tv', 'story', 'cookie', 'crayon',
-  'gift', 'sparkle', 'star', 'home', 'user', 'clock', 'trophy', 'shield'
+  'gift', 'sparkle', 'star', 'home', 'user', 'clock', 'trophy', 'shield',
+  'water', 'bath', 'moon', 'paint', 'toys', 'abacus', 'abc', 'scissors',
+  'wave', 'dog', 'icecream', 'tent', 'movie', 'family'
 ];
 export const ICON_LABEL = {
   sunrise: '起床', brush: '刷牙', breakfast: '早餐', book: '阅读', pencil: '练字', run: '运动', bag: '书包', broom: '家务',
   heart: '爱心', flower: '浇花', music: '音乐', bike: '骑车', tv: '动画', story: '故事', cookie: '饼干', crayon: '彩笔',
-  gift: '礼物', sparkle: '星星', star: '星星', home: '家', user: '自己', clock: '时间', trophy: '奖杯', shield: '勇敢'
+  gift: '礼物', sparkle: '闪亮星星', star: '星星', home: '家', user: '自己', clock: '时间', trophy: '奖杯', shield: '勇敢',
+  water: '喝水', bath: '洗澡', moon: '早睡', paint: '画画', toys: '整理玩具', abacus: '口算', abc: '英语', scissors: '手工',
+  wave: '礼貌', dog: '遛狗', icecream: '冰淇淋', tent: '露营', movie: '电影', family: '亲子时光'
 };
 export const TILE_BY_ICON = {
   sunrise: 'tile-star', brush: 'tile-sky', breakfast: 'tile-coral', book: 'tile-sky', pencil: 'tile-violet', run: 'tile-growth',
   bag: 'tile-neutral', broom: 'tile-growth', heart: 'tile-coral', flower: 'tile-growth', music: 'tile-violet', bike: 'tile-sky',
   tv: 'tile-coral', story: 'tile-violet', cookie: 'tile-star', crayon: 'tile-sky', gift: 'tile-coral', sparkle: 'tile-star',
-  star: 'tile-star', home: 'tile-neutral', user: 'tile-neutral', clock: 'tile-sky', trophy: 'tile-star', shield: 'tile-growth'
+  star: 'tile-star', home: 'tile-neutral', user: 'tile-neutral', clock: 'tile-sky', trophy: 'tile-star', shield: 'tile-growth',
+  water: 'tile-sky', bath: 'tile-sky', moon: 'tile-violet', paint: 'tile-coral', toys: 'tile-coral', abacus: 'tile-star',
+  abc: 'tile-coral', scissors: 'tile-violet', wave: 'tile-growth', dog: 'tile-star', icecream: 'tile-coral', tent: 'tile-growth',
+  movie: 'tile-violet', family: 'tile-coral'
 };
 export const TILE_CLASSES = ['tile-star', 'tile-growth', 'tile-coral', 'tile-sky', 'tile-violet', 'tile-neutral'];
 export const tileFor = (iconName, idx = 0) => TILE_BY_ICON[iconName] || TILE_CLASSES[idx % TILE_CLASSES.length];
@@ -109,9 +116,9 @@ export const TEMPLATE_REWARDS = [
 ];
 
 export const VOICE_POOLS = {
-  checkin: ['打卡成功，今天也在进步！', '真棒，又完成一项打卡！', '小小的坚持，正在变成大进步！'],
-  task: ['任务完成，干得漂亮！', '认真做的样子真好看！', '这一颗星，是你努力换来的！']
+  checkin: ['耶，你做到啦！', '好棒呀，又完成一个！', '谢谢你这么认真！'],
+  task: ['任务完成啦，真厉害！', '哇，你做得真好！', '这颗小星星送给你！']
 };
-export const ALL_DONE_VOICE = '今天的打卡和任务全部完成啦，为你鼓掌！';
-export const GROWTH_VOICE = '星星罐装满啦，多出来的变成成长星！';
+export const ALL_DONE_VOICE = '今天全部做完啦，给自己鼓鼓掌！';
+export const GROWTH_VOICE = '星星罐装满啦，多出来的星星变成成长星啦！';
 export const WEEKDAY_CN = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];

@@ -1,6 +1,6 @@
 /* 页面渲染：沿用原型模板与样式类名，状态由 js/ui/state.js 提供 */
 import { state, UI } from './state.js';
-import { icon, esc, pad2, $, $$ } from './dom.js';
+import { icon, itemIcon, esc, pad2, $, $$ } from './dom.js';
 import {
   PET_IDS, PET_META, STAGES, PET_LINES, PET_HAPPY, UNLOCK_COPY, BG_LIB, BG_DEFAULT,
   ICON_CHOICES, ICON_LABEL, TILE_BY_ICON, TILE_CLASSES, tileFor, WEEKDAY_CN,
@@ -183,7 +183,7 @@ function todayHtml() {
         const tileCls = tileFor(c.icon, c.sort);
         if (c.done) {
           return `<div class="ctile done" aria-disabled="true">
-            <span class="icontile ${tileCls}">${icon(c.icon)}</span>
+            <span class="icontile ${tileCls}">${itemIcon(c.icon)}</span>
             <div class="ctile-body"><span class="ctile-name">${esc(c.name)}</span><span class="ctile-done-txt">已打卡 ✓ +${c.reward}★</span></div>
             <span class="ctile-check">${icon('check')}</span>
           </div>`;
@@ -191,7 +191,7 @@ function todayHtml() {
         const p = previewReward(e, c.reward);
         const aria = `打卡 ${c.name}，奖励${p.dStar > 0 ? `星星 ${p.dStar} 颗` : ''}${p.dStar > 0 && p.dGrowth > 0 ? '，' : ''}${p.dGrowth > 0 ? `成长星 ${p.dGrowth} 颗` : ''}`;
         return `<button class="ctile" data-act="complete-checkin" data-id="${c.id}" aria-label="${esc(aria)}">
-          <span class="icontile ${tileCls}">${icon(c.icon)}</span>
+          <span class="icontile ${tileCls}">${itemIcon(c.icon)}</span>
           <div class="ctile-body"><span class="ctile-name">${esc(c.name)}</span><span class="ctile-reward">${previewPills(p)}</span></div>
         </button>`;
       }).join('')}</div>`;
@@ -205,7 +205,7 @@ function todayHtml() {
     const tileCls = tileFor(t.icon, t.sort);
     if (t.done) {
       return `<div class="task-row done">
-        <div class="task-icon-wrap"><span class="icontile ${tileCls}">${icon(t.icon)}</span><span class="task-check">${icon('check')}</span></div>
+        <div class="task-icon-wrap"><span class="icontile ${tileCls}">${itemIcon(t.icon)}</span><span class="task-check">${icon('check')}</span></div>
         <div class="task-name">${esc(t.name)}</div>
         <div class="task-rewards"><span class="task-done-label">已获得 +${t.reward}★</span></div>
         <button class="btn task-btn done-btn" disabled aria-disabled="true">已完成 ✓</button>
@@ -213,7 +213,7 @@ function todayHtml() {
     }
     const p = previewReward(e, t.reward);
     return `<div class="task-row">
-      <div class="task-icon-wrap"><span class="icontile ${tileCls}">${icon(t.icon)}</span></div>
+      <div class="task-icon-wrap"><span class="icontile ${tileCls}">${itemIcon(t.icon)}</span></div>
       <div class="task-name">${esc(t.name)}</div>
       <div class="task-rewards">${previewPills(p)}</div>
       <button class="btn btn-primary task-btn" data-act="complete-task" data-id="${t.id}">完成</button>
@@ -295,7 +295,7 @@ function shopHtml() {
           const tileCls = tileFor(r.icon, r.sort);
           const can = state.S >= r.cost;
           return `<article class="card reward-card">
-            <span class="icontile lg ${tileCls}">${icon(r.icon)}</span>
+            <span class="icontile lg ${tileCls}">${itemIcon(r.icon)}</span>
             <div class="reward-name">${esc(r.name)}</div>
             <div class="reward-desc">${esc(r.desc || '')}</div>
             <div class="reward-foot">
@@ -321,7 +321,7 @@ function shopHtml() {
     html += `<div class="card" style="margin-bottom:10px">
       <div class="card-head" style="margin-bottom:8px"><div class="card-title">${g.title} <span class="card-sub">（${g.items.length}）</span></div></div>
       <div class="redeem-list">${g.items.map((r) => `<div class="redeem-row" style="padding:8px 4px;border-bottom:1px dashed var(--line)">
-        <span class="icontile sm ${tileFor(r.icon, 0)}">${icon(r.icon)}</span>
+        <span class="icontile sm ${tileFor(r.icon, 0)}">${itemIcon(r.icon)}</span>
         <div class="redeem-info"><div class="redeem-name">${esc(r.name)}</div><div class="redeem-meta">${esc(r.dateLabel || '')} ${r.time || ''} · ${r.cost}★</div></div>
         ${redemptionStatusPill(r.status)}
       </div>`).join('')}</div>
@@ -458,7 +458,7 @@ function adminCheckinHtml() {
   const all = state.checkinItems.slice().sort((a, b) => a.sort - b.sort);
   const items = all.filter((c) => UI.filters.checkin === 'active' ? c.active : !c.active);
   const rows = items.map((c, i) => `<div class="admin-row ${c.active ? '' : 'archived'}">
-    <span class="icontile ${tileFor(c.icon, c.sort)}">${icon(c.icon)}</span>
+    <span class="icontile ${tileFor(c.icon, c.sort)}">${itemIcon(c.icon)}</span>
     <div class="admin-main"><span class="admin-name">${esc(c.name)}</span><span class="admin-meta"><span class="pill pill-star">${icon('star')}+${c.reward}★</span><span class="pill pill-neutral">每天 · 1 次</span>${c.active ? (c.done ? `<span class="pill pill-growth">今日已打卡</span>` : `<span class="pill pill-neutral">今日待打卡</span>`) : `<span class="pill pill-danger">已归档</span>`}</span></div>
     ${actionBtns('checkin', c, i === 0, i === items.length - 1, !c.used)}
   </div>`).join('');
@@ -470,7 +470,7 @@ function adminTaskHtml() {
   const all = state.tasks.slice().sort((a, b) => a.sort - b.sort);
   const items = all.filter((t) => UI.filters.task === 'active' ? t.active : !t.active);
   const rows = items.map((t, i) => `<div class="admin-row ${t.active ? '' : 'archived'}">
-    <span class="icontile ${tileFor(t.icon, t.sort)}">${icon(t.icon)}</span>
+    <span class="icontile ${tileFor(t.icon, t.sort)}">${itemIcon(t.icon)}</span>
     <div class="admin-main"><span class="admin-name">${esc(t.name)}</span><span class="admin-meta"><span class="pill pill-star">${icon('star')}+${t.reward}★</span><span class="pill pill-neutral">${icon('clock')}${esc(scheduleLabel(t))}</span>${t.active ? (t.done ? `<span class="pill pill-growth">今日已完成</span>` : (isTaskToday(t) ? `<span class="pill pill-neutral">今日可做</span>` : `<span class="pill pill-neutral">今日不出现</span>`)) : `<span class="pill pill-danger">已归档</span>`}</span></div>
     ${actionBtns('task', t, i === 0, i === items.length - 1, !t.used)}
   </div>`).join('');
@@ -484,7 +484,7 @@ function adminRewardHtml() {
   const rows = items.map((r, i) => {
     const everUsed = state.redemptions.some((x) => x.rewardId === r.id);
     return `<div class="admin-row ${r.active ? '' : 'archived'}">
-      <span class="icontile ${tileFor(r.icon, r.sort)}">${icon(r.icon)}</span>
+      <span class="icontile ${tileFor(r.icon, r.sort)}">${itemIcon(r.icon)}</span>
       <div class="admin-main"><span class="admin-name">${esc(r.name)}</span><span class="admin-meta"><span class="pill pill-star">${icon('star')}${r.cost}★</span>${r.desc ? `<span class="admin-desc">${esc(r.desc)}</span>` : ''}${r.active ? `<span class="pill pill-growth">启用中</span>` : `<span class="pill pill-danger">已归档</span>`}</span></div>
       ${actionBtns('reward', r, i === 0, i === items.length - 1, !everUsed)}
     </div>`;
@@ -499,7 +499,7 @@ function fulfillHtml() {
   const pendList = pend.length === 0
     ? `<div class="card">${emptyState('receipt', '现在没有待兑现的奖励，真轻松。')}</div>`
     : `<div class="card"><div class="card-head" style="margin-bottom:8px"><div class="card-title">${icon('clock')}待兑现 <span class="card-sub">（${pend.length}）</span></div></div><div class="admin-list">${pend.map((r) => `<div class="admin-row" style="flex-wrap:wrap">
-        <span class="icontile ${tileFor(r.icon, 0)}">${icon(r.icon)}</span>
+        <span class="icontile ${tileFor(r.icon, 0)}">${itemIcon(r.icon)}</span>
         <div class="admin-main"><span class="admin-name">${esc(r.name)}</span><span class="admin-meta"><span class="pill pill-neutral">${icon('clock')}${esc(r.dateLabel || '')} ${r.time || ''} · ${r.cost}★</span><span class="pill pill-star">待兑现</span></span></div>
         <div class="admin-actions" style="width:auto;gap:6px">
           <button class="btn btn-growth btn-md" data-act="fulfill-open" data-id="${r.id}">${icon('check')}已兑现</button>
@@ -507,7 +507,7 @@ function fulfillHtml() {
         </div>
       </div>`).join('')}</div></div>`;
   const histRows = history.map((r) => `<div class="redeem-row" style="padding:8px 4px;border-bottom:1px dashed var(--line)">
-      <span class="icontile sm ${tileFor(r.icon, 0)}">${icon(r.icon)}</span>
+      <span class="icontile sm ${tileFor(r.icon, 0)}">${itemIcon(r.icon)}</span>
       <div class="redeem-info"><div class="redeem-name">${esc(r.name)}</div><div class="redeem-meta">${esc(r.dateLabel || '')} ${r.time || ''} · ${r.cost}★${r.handledAt ? ` · 处理于 ${r.handledAt}` : ''}</div></div>
       ${redemptionStatusPill(r.status)}
     </div>`).join('');
@@ -652,6 +652,28 @@ function keypadHtml(act, fnLabel, fnAct, fnDisabled = false) {
   html += `<button class="pin-key fn" data-act="${act}" data-key="del" aria-label="删除一位">⌫</button>`;
   return `<div class="pinpad">${html}</div>`;
 }
+/* 星星数量：点加减或直接键入数字（对家长更省事，不用连点 24 次） */
+function starNumInput(field, value, min, max, label) {
+  const v = Number.isFinite(Number(value)) ? Number(value) : min;
+  return `<div class="stepper-input"><input type="text" inputmode="numeric" pattern="[0-9]*" maxlength="${String(max).length}" data-form-num="${field}" data-min="${min}" data-max="${max}" value="${v}" aria-label="${label}（${min}–${max}）" autocomplete="off"><span class="unit" aria-hidden="true">★</span></div>`;
+}
+function refreshGuidePinDots() {
+  const g = UI.guide;
+  if (!g) return;
+  const box = $('.guide-card .pin-dots');
+  if (!box) { renderApp(); return; }
+  const n = String(g.pinInput || '').length;
+  const dots = box.querySelectorAll('.pin-dot');
+  if (dots.length === 4) {
+    dots.forEach((d, i) => d.classList.toggle('filled', i < n));
+    box.setAttribute('aria-label', `已输入 ${n} 位`);
+    box.classList.toggle('shake', !!g.shake);
+    const err = $('.guide-card .pin-error');
+    if (err) err.textContent = g.error || '';
+  } else {
+    renderApp();
+  }
+}
 function guidePinDots() {
   const g = UI.guide;
   const n = g.pinInput.length;
@@ -742,7 +764,7 @@ function confirmModalHtml(inner, size = 'sm', extra = '') {
 }
 function formError(field, msg) { return msg ? `<div class="error">${icon('alert')}<span>${esc(msg)}</span></div>` : ''; }
 function iconPickerHtml(current) {
-  return `<div class="icon-grid" role="group" aria-label="选择图标">${ICON_CHOICES.map((ic) => `<button type="button" class="icon-opt ${ic === current ? 'active' : ''}" data-act="form-icon" data-icon="${ic}" aria-label="${ICON_LABEL[ic] || ic}" aria-pressed="${ic === current}">${icon(ic)}</button>`).join('')}</div>`;
+  return `<div class="icon-grid" role="group" aria-label="选择图标">${ICON_CHOICES.map((ic) => `<button type="button" class="icon-opt ${ic === current ? 'active' : ''}" data-act="form-icon" data-icon="${ic}" aria-label="${ICON_LABEL[ic] || ic}" aria-pressed="${ic === current}">${itemIcon(ic)}</button>`).join('')}</div>`;
 }
 function modalHtml() {
   const m = UI.modal;
@@ -752,7 +774,7 @@ function modalHtml() {
     const r = state.rewards.find((x) => x.id === m.rewardId);
     if (!r) return '';
     return confirmModalHtml(`<div class="modal-head"><div></div>${X}</div>
-      <div class="reward-hero"><span class="icontile lg ${tileFor(r.icon, r.sort)}">${icon(r.icon)}</span><div class="modal-title">用 ${r.cost}★ 兑换「${esc(r.name)}」？</div>${r.desc ? `<div class="modal-sub">${esc(r.desc)}</div>` : ''}</div>
+      <div class="reward-hero"><span class="icontile lg ${tileFor(r.icon, r.sort)}">${itemIcon(r.icon)}</span><div class="modal-title">用 ${r.cost}★ 兑换「${esc(r.name)}」？</div>${r.desc ? `<div class="modal-sub">${esc(r.desc)}</div>` : ''}</div>
       <div class="modal-body" style="margin-top:12px"><div class="balance-preview"><span>现在 ${state.S}★</span><span class="arrow">→</span><span class="after">兑换后 ${state.S - r.cost}★</span></div><div class="mini-note" style="text-align:center">确认后立即扣星并进入“待兑现”，不提供 5 秒撤销；反悔可由家长在待兑现阶段取消并退星。</div></div>
       <div class="modal-foot"><button class="btn btn-secondary btn-md" data-act="close-modal">再想想</button><button class="btn btn-primary btn-md" data-act="confirm-redeem" data-id="${r.id}">确认兑换</button></div>`, 'sm');
   }
@@ -849,13 +871,13 @@ function modalHtml() {
     if (m.type === 'checkin-form') {
       fields = `<div class="field ${errs.name ? 'invalid' : ''}"><label for="f-name">名称 <span class="req">*</span><span class="count" data-form-count="name">${[...(m.name || '')].length}/16</span></label><input class="input" id="f-name" data-form="name" value="${esc(m.name || '')}" maxlength="16" placeholder="例如：按时睡觉" autocomplete="off">${formError('name', errs.name)}</div>
         <div class="field ${errs.icon ? 'invalid' : ''}"><label>图标</label>${iconPickerHtml(m.icon)}${formError('icon', errs.icon)}</div>
-        <div class="field ${errs.reward ? 'invalid' : ''}"><label>奖励星星（1–5★）</label><div class="row wrap"><div class="stepper"><button data-act="form-step" data-field="reward" data-delta="-1" ${m.reward <= 1 ? 'disabled' : ''} aria-label="减少">−</button><span class="val">${m.reward}★</span><button data-act="form-step" data-field="reward" data-delta="1" ${m.reward >= 5 ? 'disabled' : ''} aria-label="增加">+</button></div><div class="quick-opts">${[1, 2, 3, 5].map((n) => `<button class="quick-opt ${m.reward === n ? 'active' : ''}" data-act="form-set" data-field="reward" data-val="${n}">${n}★</button>`).join('')}</div></div><div class="hint">每个打卡项目每天可打卡 1 次，始终按每天出现；需要按星期或单日安排请用“任务管理”。</div>${formError('reward', errs.reward)}</div>`;
+        <div class="field ${errs.reward ? 'invalid' : ''}"><label>奖励星星（1–5★）</label><div class="row wrap"><div class="stepper"><button data-act="form-step" data-field="reward" data-delta="-1" ${Number(m.reward) <= 1 ? 'disabled' : ''} aria-label="减少">−</button>${starNumInput('reward', m.reward, 1, 5, '奖励星星')}<button data-act="form-step" data-field="reward" data-delta="1" ${Number(m.reward) >= 5 ? 'disabled' : ''} aria-label="增加">+</button></div><div class="quick-opts">${[1, 2, 3, 4, 5].map((n) => `<button class="quick-opt ${Number(m.reward) === n ? 'active' : ''}" data-act="form-set" data-field="reward" data-val="${n}">${n}★</button>`).join('')}</div></div><div class="hint">每个打卡项目每天可打卡 1 次，始终按每天出现；需要按星期或单日安排请用“任务管理”。</div>${formError('reward', errs.reward)}</div>`;
     } else if (m.type === 'task-form') {
       fields = `<div class="field ${errs.name ? 'invalid' : ''}"><label for="f-name">名称 <span class="req">*</span><span class="count" data-form-count="name">${[...(m.name || '')].length}/16</span></label><input class="input" id="f-name" data-form="name" value="${esc(m.name || '')}" maxlength="16" placeholder="例如：给植物浇水" autocomplete="off">${formError('name', errs.name)}</div>
         <div class="field ${errs.icon ? 'invalid' : ''}"><label>图标</label>${iconPickerHtml(m.icon)}${formError('icon', errs.icon)}</div>
         <div class="form-grid">
-          <div class="field ${errs.reward ? 'invalid' : ''}"><label>奖励星星（1–10★）</label><div class="stepper"><button data-act="form-step" data-field="reward" data-delta="-1" ${m.reward <= 1 ? 'disabled' : ''} aria-label="减少">−</button><span class="val">${m.reward}★</span><button data-act="form-step" data-field="reward" data-delta="1" ${m.reward >= 10 ? 'disabled' : ''} aria-label="增加">+</button></div>${formError('reward', errs.reward)}</div>
-          <div class="field"><label>快捷奖励</label><div class="quick-opts">${[1, 2, 3, 5].map((n) => `<button class="quick-opt ${m.reward === n ? 'active' : ''}" data-act="form-set" data-field="reward" data-val="${n}">${n}★</button>`).join('')}</div></div>
+          <div class="field ${errs.reward ? 'invalid' : ''}"><label>奖励星星（1–10★）</label><div class="stepper"><button data-act="form-step" data-field="reward" data-delta="-1" ${Number(m.reward) <= 1 ? 'disabled' : ''} aria-label="减少">−</button>${starNumInput('reward', m.reward, 1, 10, '奖励星星')}<button data-act="form-step" data-field="reward" data-delta="1" ${Number(m.reward) >= 10 ? 'disabled' : ''} aria-label="增加">+</button></div>${formError('reward', errs.reward)}</div>
+          <div class="field"><label>快捷奖励</label><div class="quick-opts">${[1, 2, 3, 5].map((n) => `<button class="quick-opt ${Number(m.reward) === n ? 'active' : ''}" data-act="form-set" data-field="reward" data-val="${n}">${n}★</button>`).join('')}</div><div class="hint">也可以直接点上面的数字框输入</div></div>
         </div>
         <div class="field ${errs.schedule ? 'invalid' : ''}"><label>重复方式</label><div class="seg" style="min-height:56px"><button class="${m.repeat === 'daily' ? 'active' : ''}" data-act="form-repeat" data-val="daily">每天</button><button class="${m.repeat === 'weekly' ? 'active' : ''}" data-act="form-repeat" data-val="weekly">指定星期</button><button class="${m.repeat === 'once' ? 'active' : ''}" data-act="form-repeat" data-val="once">仅某天</button></div>
           ${m.repeat === 'weekly' ? `<div class="weekday-row" style="margin-top:6px">${['一', '二', '三', '四', '五', '六', '日'].map((lbl, i) => `<button type="button" class="wd-btn ${m.weekdays.includes(i + 1) ? 'active' : ''}" data-act="form-weekday" data-day="${i + 1}" aria-pressed="${m.weekdays.includes(i + 1)}">${lbl}</button>`).join('')}</div><div class="hint">至少选择 1 天；例如“上学的日子”可选周一至周五。</div>` : ''}
@@ -866,7 +888,7 @@ function modalHtml() {
       fields = `<div class="field ${errs.name ? 'invalid' : ''}"><label for="f-name">名称 <span class="req">*</span><span class="count" data-form-count="name">${[...(m.name || '')].length}/16</span></label><input class="input" id="f-name" data-form="name" value="${esc(m.name || '')}" maxlength="16" placeholder="例如：周末全家去野餐" autocomplete="off">${formError('name', errs.name)}</div>
         <div class="field ${errs.desc ? 'invalid' : ''}"><label for="f-desc">说明（可选）<span class="count" data-form-count="desc">${[...(m.desc || '')].length}/40</span></label><textarea class="input" id="f-desc" data-form="desc" maxlength="40" placeholder="给孩子的一句说明，最多 40 字">${esc(m.desc || '')}</textarea>${formError('desc', errs.desc)}</div>
         <div class="field ${errs.icon ? 'invalid' : ''}"><label>图标</label>${iconPickerHtml(m.icon)}${formError('icon', errs.icon)}</div>
-        <div class="field ${errs.cost ? 'invalid' : ''}"><label>所需星星（1–99★）</label><div class="row wrap"><div class="stepper"><button data-act="form-step" data-field="cost" data-delta="-1" ${m.cost <= 1 ? 'disabled' : ''} aria-label="减少">−</button><span class="val">${m.cost}★</span><button data-act="form-step" data-field="cost" data-delta="1" ${m.cost >= 99 ? 'disabled' : ''} aria-label="增加">+</button></div><div class="quick-opts"><button class="quick-opt" data-act="form-step" data-field="cost" data-delta="-5" ${m.cost <= 1 ? 'disabled' : ''}>−5</button><button class="quick-opt" data-act="form-step" data-field="cost" data-delta="5" ${m.cost >= 99 ? 'disabled' : ''}>+5</button></div></div>${formError('cost', errs.cost)}</div>`;
+        <div class="field ${errs.cost ? 'invalid' : ''}"><label>所需星星（1–99★）</label><div class="row wrap"><div class="stepper"><button data-act="form-step" data-field="cost" data-delta="-1" ${Number(m.cost) <= 1 ? 'disabled' : ''} aria-label="减少">−</button>${starNumInput('cost', m.cost, 1, 99, '所需星星')}<button data-act="form-step" data-field="cost" data-delta="1" ${Number(m.cost) >= 99 ? 'disabled' : ''} aria-label="增加">+</button></div><div class="quick-opts"><button class="quick-opt" data-act="form-step" data-field="cost" data-delta="-5" ${Number(m.cost) <= 1 ? 'disabled' : ''}>−5</button><button class="quick-opt" data-act="form-step" data-field="cost" data-delta="5" ${Number(m.cost) >= 99 ? 'disabled' : ''}>+5</button></div></div><div class="hint">直接点数字框输入，例如 25；也可以用加减和 ±5 微调。</div>${formError('cost', errs.cost)}</div>`;
     }
     return confirmModalHtml(`<div class="modal-head"><div><div class="modal-title">${isNew ? '新建' : '编辑'}${titles}</div><div class="modal-sub">${m.type === 'checkin-form' ? '完成后获得星星，计入每日 10★ 上限；多个打卡项目互相独立。' : m.type === 'task-form' ? '保存后立即刷新今日列表；修改不会改变已有记录的展示快照。' : '保存后立即刷新星星商店；已有兑换记录保留当时的价格与名称快照。'}</div></div>${X}</div>
       <div class="modal-body">${fields}</div>
@@ -895,11 +917,34 @@ function evoOverlayHtml() {
 }
 function renderOverlay() {
   const root = $('#overlay-root');
+  if (!root) return;
+  const prevKey = root.dataset.key || '';
   let html = '';
   if (UI.pin) html += pinOverlayHtml();
   else if (UI.evo) html += evoOverlayHtml();
   else if (UI.modal) html += modalHtml();
+  const nextKey = UI.pin ? `pin:${UI.pin.mode}:${UI.pin.step || ''}` : UI.evo ? 'evo' : UI.modal ? `modal:${UI.modal.type}:${UI.modal.mode || ''}:${UI.modal.id || ''}` : '';
+  // 同一弹层内的局部刷新（PIN 输入、步进器、图标选择等）跳过入场动画，避免整层重播造成闪烁
+  root.dataset.key = nextKey;
+  root.classList.toggle('no-anim', !!nextKey && nextKey === prevKey);
   root.innerHTML = html;
+}
+
+/* PIN 圆点原地更新：不重建弹层 DOM，避免整层动画重播 */
+function refreshPinDots() {
+  const p = UI.pin;
+  if (!p) return;
+  const box = $('#overlay-root .pin-dots');
+  if (!box) { renderOverlay(); return; }
+  const n = p.input.length;
+  const dots = box.querySelectorAll('.pin-dot');
+  if (dots.length === 4) {
+    dots.forEach((d, i) => d.classList.toggle('filled', i < n));
+    box.setAttribute('aria-label', `已输入 ${n} 位`);
+    box.classList.toggle('shake', !!p.shake);
+  } else {
+    renderOverlay();
+  }
 }
 function renderToast() {
   const root = $('#toast-root');
@@ -1103,4 +1148,4 @@ export function renderApp() {
 }
 export function renderReview() { /* production 不显示评审条 */ }
 export function renderAll() { renderApp(); renderOverlay(); renderReview(); renderToast(); }
-export { iconPickerHtml, modalHtml, evoOverlayHtml, pinOverlayHtml, parentSectionHtml, guideHtml, todayHtml, shopHtml, petPageHtml, renderOverlay, renderToast, showToast, closeToast, topbarHtml, guidePreviewText, confirmModalHtml, formError, keypadHtml, guidePinDots, parentHtml, parentNavHtml, parentHeadHtml, adminCheckinHtml, adminTaskHtml, adminRewardHtml, fulfillHtml, parentSettingsHtml, railHtml, bottomNavHtml, emptyState };
+export { iconPickerHtml, modalHtml, evoOverlayHtml, pinOverlayHtml, parentSectionHtml, guideHtml, todayHtml, shopHtml, petPageHtml, renderOverlay, refreshPinDots, refreshGuidePinDots, renderToast, showToast, closeToast, topbarHtml, guidePreviewText, confirmModalHtml, formError, keypadHtml, guidePinDots, parentHtml, parentNavHtml, parentHeadHtml, adminCheckinHtml, adminTaskHtml, adminRewardHtml, fulfillHtml, parentSettingsHtml, railHtml, bottomNavHtml, emptyState };

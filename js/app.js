@@ -23,6 +23,7 @@ import { $, $$, esc, icon, pad2 } from './ui/dom.js';
 import { state, UI } from './ui/state.js';
 import {
   renderApp, renderOverlay, renderToast, renderAll, renderReview,
+  refreshPinDots, refreshGuidePinDots,
   showToast, closeToast, guidePreviewText, recordsHtml, activeCheckins, todayTasks,
   todayE, pendingCount
 } from './ui/render.js';
@@ -685,7 +686,7 @@ async function toggleSound(kind) {
 }
 function testVoice() {
   if (!state.voiceOn) return;
-  speakLine('今天也在慢慢长大，真棒！', true);
+  speakLine('你今天真棒，我们为你骄傲！', true);
   showToast({ main: '试听激励语音', sub: '使用设备本地中文语音合成', undoable: false, timeout: 2400 });
 }
 function testPetSound() {
@@ -700,16 +701,16 @@ function updatePinDisplayError(msg) {
   UI.pin.error = msg; UI.pin.shake = true; UI.pin.input = '';
   renderOverlay();
   clearTimer('shakeTimer');
-  UI.shakeTimer = setTimeout(() => { if (UI.pin) { UI.pin.shake = false; renderOverlay(); } }, 420);
+  UI.shakeTimer = setTimeout(() => { if (UI.pin) { UI.pin.shake = false; refreshPinDots(); } }, 420);
 }
 async function handlePinKey(key) {
   const p = UI.pin;
   if (!p) return;
-  if (key === 'del') { p.input = p.input.slice(0, -1); renderOverlay(); return; }
+  if (key === 'del') { p.input = p.input.slice(0, -1); refreshPinDots(); return; }
   if (!/^\d$/.test(String(key))) return;
   if (p.input.length >= 4) return;
   p.input += String(key);
-  if (p.input.length < 4) { renderOverlay(); return; }
+  if (p.input.length < 4) { refreshPinDots(); return; }
   const pin = p.input;
   if (p.mode === 'verify') {
     const ok = await verifyPin(pin, state.facts.settings);
@@ -886,12 +887,12 @@ function guideNext() {
 function handleGuideKey(key) {
   const g = UI.guide;
   if (guideBusy) return;
-  if (key === 'del') { g.pinInput = g.pinInput.slice(0, -1); renderApp(); return; }
+  if (key === 'del') { g.pinInput = g.pinInput.slice(0, -1); g.error = ''; refreshGuidePinDots(); return; }
   if (!/^\d$/.test(String(key))) return;
   if (g.pinInput.length >= 4) return;
   g.pinInput += String(key);
   g.error = '';
-  if (g.pinInput.length < 4) { renderApp(); return; }
+  if (g.pinInput.length < 4) { refreshGuidePinDots(); return; }
   const pin = g.pinInput;
   if (g.pinPhase === 'new') {
     g.pinFirst = pin; g.pinInput = ''; g.pinPhase = 'confirm'; renderApp(); return;
@@ -901,7 +902,7 @@ function handleGuideKey(key) {
     g.pinPhase = 'new'; g.pinInput = ''; g.pinFirst = ''; g.shake = true;
     renderApp();
     clearTimer('shakeTimer');
-    UI.shakeTimer = setTimeout(() => { if (UI.guide) { UI.guide.shake = false; renderApp(); } }, 420);
+    UI.shakeTimer = setTimeout(() => { if (UI.guide) { UI.guide.shake = false; refreshGuidePinDots(); } }, 420);
     return;
   }
   guideFinish(pin);
@@ -981,6 +982,17 @@ async function checkUpdateAction() {
 }
 
 /* ============================ 事件委托 ============================ */
+/* 事项图标 PNG 加载失败时回退到内联线性 SVG（error 事件不冒泡，用捕获阶段） */
+document.addEventListener('error', (e) => {
+  const img = e.target;
+  if (img && img.tagName === 'IMG' && img.classList.contains('item-icon')) img.dataset.failed = '1';
+}, true);
+/* 浏览器从缓存恢复页面（bfcache）时重新检查可能漏掉失败的图片 */
+window.addEventListener('pageshow', () => {
+  document.querySelectorAll('img.item-icon').forEach((img) => {
+    if (img.complete && img.naturalWidth === 0) img.dataset.failed = '1';
+  });
+});
 document.addEventListener('click', async (e) => {
   const el = e.target.closest('[data-act]');
   if (!el) return;
@@ -1083,7 +1095,7 @@ document.addEventListener('click', async (e) => {
     case 'guide-next': guideNext(); break;
     case 'guide-toggle-template': UI.guide.templateOn = !UI.guide.templateOn; renderApp(); break;
     case 'guide-key': handleGuideKey(el.dataset.key); break;
-    case 'guide-pin-clear': if (UI.guide) { UI.guide.pinInput = ''; UI.guide.error = ''; renderApp(); } break;
+    case 'guide-pin-clear': if (UI.guide) { UI.guide.pinInput = ''; UI.guide.error = ''; refreshGuidePinDots(); } break;
     default: break;
   }
 });
@@ -1102,6 +1114,16 @@ document.addEventListener('input', (e) => {
     return;
   }
   if (t.dataset.pin === 'phrase' && UI.pin) { UI.pin.phrase = t.value; return; }
+  if (t.dataset.formNum && UI.modal) {
+    const field = t.dataset.formNum;
+    const min = parseInt(t.dataset.min, 10) || 1;
+    const max = parseInt(t.dataset.max, 10) || 99;
+    const digits = String(t.value).replace(/[^\d]/g, '').slice(0, String(max).length);
+    if (t.value !== digits) t.value = digits;
+    UI.modal[field] = digits === '' ? '' : Math.max(min, Math.min(max, parseInt(digits, 10)));
+    if (UI.modal.errors) delete UI.modal.errors[field];
+    return;
+  }
   if (t.dataset.form && UI.modal) {
     const field = t.dataset.form;
     UI.modal[field] = t.value;
@@ -1127,6 +1149,17 @@ document.addEventListener('input', (e) => {
 document.addEventListener('change', (e) => {
   const t = e.target;
   if (!t || !t.dataset) return;
+  if (t.dataset.formNum && UI.modal) {
+    const field = t.dataset.formNum;
+    const min = parseInt(t.dataset.min, 10) || 1;
+    const max = parseInt(t.dataset.max, 10) || 99;
+    const n = parseInt(String(t.value).replace(/[^\d]/g, ''), 10);
+    const v = Number.isFinite(n) ? Math.max(min, Math.min(max, n)) : min;
+    UI.modal[field] = v;
+    t.value = String(v);
+    if (UI.modal.errors) delete UI.modal.errors[field];
+    return;
+  }
   if (t.id === 'import-file') {
     const file = t.files && t.files[0];
     if (file) handleImportFile(file);
